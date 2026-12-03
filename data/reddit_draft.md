@@ -1,25 +1,22 @@
-Title: What moved on Hwahae (Korea's biggest cosmetics review app) this week, 2026-11-19 to 2026-11-26
+Title: What moved on Hwahae (Korea's biggest cosmetics review app) this week, 2026-11-26 to 2026-12-03
 
 I track the public Hwahae top 20s every day. Here is what changed over the last week. Ratings and review counts are from Korean users.
 
 **Biggest climbers**
 
-- Mediheal Madecassoside Blemish-Mark Repair Serum: #13 to #10 in Korean serums and essences (4.36, 9,368 reviews)
-- Rijyueksel Calming Clear Cream: #16 to #13 in Korean moisturizers (4.58, 455 reviews)
-- Aestura Atobarrier 365 Hydro Essence: #15 to #13 in Korean serums and essences (4.63, 3,092 reviews)
-- ShionLe Kelp Collagen Firming Mask: #15 to #13 in Korean face masks (4.59, 1,836 reviews)
-- S.NATURE Aqua 365 UV Sunscreen SPF50+ PA++++: #4 to #3 in Korean sunscreens (4.72, 5,120 reviews)
-- Laneige Lip Sleeping Mask EX (Berry): #7 to #6 in Korean lip products (4.48, 3,882 reviews)
-- about_tone Skin Layer Fit Cushion SPF30 PA++ (22 Ivory): #9 to #8 in Korean cushion foundations (4.13, 165 reviews)
+- TONYMOLY Skin Tone Fixing Cover Cushion SPF40 PA++ (00 Porcelain): #14 to #11 in Korean cushion foundations (4.57, 14 reviews)
+- Banila Co Covericious Ultimate White Cushion Air SPF50+ PA++++ (21C Rose): #17 to #14 in Korean cushion foundations (4.69, 13 reviews)
+- Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #20 to #17 in Korean serums and essences (4.69, 259 reviews)
+- Dr.G Red Blemish Clear Soothing Cream EX: #10 to #8 in Korean moisturizers (4.65, 44,239 reviews)
+- Etude Ginger Sugar Overnight Lip Mask: #11 to #9 in Korean lip products (4.47, 1,384 reviews)
+- COSNORI Panthenol Barrier Toner: #14 to #12 in Korean toners (4.73, 3,479 reviews)
+- S.NATURE Aqua Oasis Panthealan Calming Pad: #14 to #12 in Korean face masks (4.73, 1,231 reviews)
 
 **New in a top 20**
 
-- Bidibichi 블랙 퍼펙션 커버 핏 쿠션 [SPF40/PA++]: #19 in Korean cushion foundations
-- Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #20 in Korean serums and essences
-- Rijyueksel 비타 비쓰리 크림: #20 in Korean moisturizers
-- Anua 어성초 약산성 딥 클렌징 워터: #20 in Korean cleansers
-- Itcheuseukin 파워10 감초줄렌 젤리패드: #20 in Korean face masks
-- Beauty of Joseon Relief Sun: Rice + Probiotics SPF50+ PA++++: #20 in Korean sunscreens
+- Abib Heartleaf Calming Toner Skin Booster: #20 in Korean toners
+- Mediheal 에센셜 마스크: #20 in Korean face masks
+- MAC Studio Fix Longwear Cushion Foundation SPF50 PA+++ (N11): #20 in Korean cushion foundations
 
 **In the overall top 20 every day (2 days)**
 
@@ -29,7 +26,7 @@ I track the public Hwahae top 20s every day. Here is what changed over the last 
 - beplain Mung Bean pH-Balanced Cleansing Foam (#4 today)
 - S.NATURE Aqua Oasis Toner (#5 today)
 - Wellage Real Hyaluronic Blue 100 Ampoule (#6 today)
-- ShionLe Kelp Ampoule Cleansing Foam (#7 today)
+- KLALYKKE Face & Body Lotion for Baby (#7 today)
 
 Full daily lists (English names, Korean prices) if anyone wants them: https://koreanbeautynow.com/this-week/
 
