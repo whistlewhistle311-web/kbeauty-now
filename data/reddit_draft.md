@@ -6,11 +6,11 @@ I track the public Hwahae top 20s every day. Here is what changed over the last 
 
 - TONYMOLY Skin Tone Fixing Cover Cushion SPF40 PA++ (00 Porcelain): #14 to #11 in Korean cushion foundations (4.57, 14 reviews)
 - Banila Co Covericious Ultimate White Cushion Air SPF50+ PA++++ (21C Rose): #17 to #14 in Korean cushion foundations (4.69, 13 reviews)
-- Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #20 to #17 in Korean serums and essences (4.69, 259 reviews)
-- Dr.G Red Blemish Clear Soothing Cream EX: #10 to #8 in Korean moisturizers (4.65, 44,239 reviews)
+- Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #20 to #17 in Korean serums and essences (4.69, 264 reviews)
+- Dr.G Red Blemish Clear Soothing Cream EX: #10 to #8 in Korean moisturizers (4.65, 44,244 reviews)
 - Etude Ginger Sugar Overnight Lip Mask: #11 to #9 in Korean lip products (4.47, 1,384 reviews)
-- COSNORI Panthenol Barrier Toner: #14 to #12 in Korean toners (4.73, 3,479 reviews)
-- S.NATURE Aqua Oasis Panthealan Calming Pad: #14 to #12 in Korean face masks (4.73, 1,231 reviews)
+- COSNORI Panthenol Barrier Toner: #14 to #12 in Korean toners (4.73, 3,480 reviews)
+- S.NATURE Aqua Oasis Panthealan Calming Pad: #14 to #12 in Korean face masks (4.73, 1,233 reviews)
 
 **New in a top 20**
 
