@@ -1,22 +1,23 @@
-Title: What moved on Hwahae (Korea's biggest cosmetics review app) this week, 2026-11-26 to 2026-12-03
+Title: What moved on Hwahae (Korea's biggest cosmetics review app) this week, 2026-12-03 to 2026-12-10
 
 I track the public Hwahae top 20s every day. Here is what changed over the last week. Ratings and review counts are from Korean users.
 
 **Biggest climbers**
 
-- TONYMOLY Skin Tone Fixing Cover Cushion SPF40 PA++ (00 Porcelain): #14 to #11 in Korean cushion foundations (4.57, 14 reviews)
-- Banila Co Covericious Ultimate White Cushion Air SPF50+ PA++++ (21C Rose): #17 to #14 in Korean cushion foundations (4.27, 15 reviews)
-- Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #20 to #17 in Korean serums and essences (4.70, 278 reviews)
-- Dr.G Red Blemish Clear Soothing Cream EX: #10 to #8 in Korean moisturizers (4.66, 44,344 reviews)
-- Etude Ginger Sugar Overnight Lip Mask: #11 to #9 in Korean lip products (4.46, 1,393 reviews)
-- COSNORI Panthenol Barrier Toner: #14 to #12 in Korean toners (4.73, 3,482 reviews)
-- S.NATURE Aqua Oasis Panthealan Calming Pad: #14 to #12 in Korean face masks (4.73, 1,236 reviews)
+- Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #17 to #9 in Korean serums and essences (4.70, 280 reviews)
+- Rijyueksel 비타 B3 크림: #18 to #14 in Korean moisturizers (4.52, 568 reviews)
+- beplain Milk Ceramide Lip Essence: #15 to #12 in Korean lip products (4.61, 214 reviews)
+- Laneige Lip Sleeping Mask EX (Berry): #7 to #5 in Korean lip products (4.48, 3,887 reviews)
+- AMPLE:N Ceramide Shot Ampoule: #9 to #7 in Korean serums and essences (4.53, 10,101 reviews)
+- ShionLe Kelp Collagen Firming Mask: #14 to #12 in Korean face masks (4.59, 1,841 reviews)
+- Parnell Cicamanu Serum Cushion SPF45 PA++ (Shade 21): #18 to #16 in Korean cushion foundations (4.06, 825 reviews)
 
 **New in a top 20**
 
-- Abib Heartleaf Calming Toner Skin Booster: #20 in Korean toners
-- Mediheal 에센셜 마스크: #20 in Korean face masks
-- MAC Studio Fix Longwear Cushion Foundation SPF50 PA+++ (N11): #20 in Korean cushion foundations
+- Nyuberipeu Matcha Deeperping Cleansing Milk: #15 in Korean cleansers
+- Dewytree AC Deep Calming Pore Pad: #20 in Korean face masks
+- LUNA 하이퍼 핏 필터 쿠션 [SPF50+/PA++++]: #20 in Korean cushion foundations
+- hince Raw Glow Gel Tint (02 Raw Rose): #20 in Korean lip products
 
 **In the overall top 20 every day (2 days)**
 

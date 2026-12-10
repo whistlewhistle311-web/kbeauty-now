@@ -76,8 +76,8 @@
 "sig": "Atobarrier 365 Cream|Aqua Squalane Moisture Cream|Dive-In Low Molecular Hyaluronic Acid Soothing Cream|Real Hyaluronic Soothing Cream|PDRN Hyaluronic Acid 100 Moisture Cream"
 },
 "https://koreanbeautynow.com/c/cushion/": {
-"date": "2026-11-12",
-"sig": "Texture Cushion|Essential Skin Nuder Cushion|Skincare Vegan Cushion|Oligo Hyaluronic Acid Healthy Cream Cushion|Black Cushion Foundation"
+"date": "2026-12-10",
+"sig": "Texture Cushion|Essential Skin Nuder Cushion|Skincare Vegan Cushion|Black Cushion Foundation|Oligo Hyaluronic Acid Healthy Cream Cushion"
 },
 "https://koreanbeautynow.com/c/lip/": {
 "date": "2026-12-04",
@@ -100,8 +100,8 @@
 "sig": "Birch Juice Moisturizing Sunscreen|Zinc Mild Up Sunscreen|Hyaluronic Acid Fresh Sun Serum|Aqua 365 UV Sunscreen|Dive-In Mild Mineral Sunscreen"
 },
 "https://koreanbeautynow.com/c/toner/": {
-"date": "2026-11-05",
-"sig": "Ceramide Mochi Toner|Aqua Oasis Toner|1025 Dokdo Toner|Ultra Low Molecular Hyaluronic Acid Toner|Dive-In Low Molecular Hyaluronic Acid Toner"
+"date": "2026-12-10",
+"sig": "Ceramide Mochi Toner|Aqua Oasis Toner|1025 Dokdo Toner|Dive-In Low Molecular Hyaluronic Acid Toner|Ultra Low Molecular Hyaluronic Acid Toner"
 },
 "https://koreanbeautynow.com/compare/abib-hyaluronic-boom-serum-water-drop-vs-wellage-real-hyaluronic-blue-100-ampoule/": {
 "date": "2026-12-10",
@@ -116,8 +116,8 @@
 "sig": "compare-cushion-2026-11"
 },
 "https://koreanbeautynow.com/compare/beplain-mung-bean-ph-balanced-cleansing-foam-vs-shionle-kelp-ampoule-cleansing-foam/": {
-"date": "2026-11-10",
-"sig": "compare-cleansing-2026-11"
+"date": "2026-12-10",
+"sig": "compare-cleansing-2026-12"
 },
 "https://koreanbeautynow.com/compare/jung-saem-mool-beauty-essential-skin-nuder-cushion-vs-anua-texture-cushion/": {
 "date": "2026-11-10",
@@ -316,20 +316,20 @@
 "sig": "Hyaluronic Boom Serum Water Drop|Atobarrier 365 Cream|Aqua Oasis Toner|Real Hyaluronic Blue 100 Ampoule|Real Hyaluronic Soothing Cream"
 },
 "https://koreanbeautynow.com/skin/dry/": {
-"date": "2026-11-19",
-"sig": "Ceramide Mochi Toner|Atobarrier 365 Cream|Hyaluronic Boom Serum Water Drop|PDRN Hyaluronic Acid Capsule 100 Serum|Aqua Oasis Toner"
+"date": "2026-12-10",
+"sig": "Ceramide Mochi Toner|Atobarrier 365 Cream|Hyaluronic Boom Serum Water Drop|PDRN Hyaluronic Acid Capsule 100 Serum|Face & Body Lotion for Baby"
 },
 "https://koreanbeautynow.com/skin/oily/": {
-"date": "2026-11-26",
-"sig": "Aqua Oasis Toner|Dive-In Low Molecular Hyaluronic Acid Soothing Cream|Ceramide Mochi Toner|Real Hyaluronic Blue 100 Ampoule|Atobarrier 365 Cream"
+"date": "2026-12-10",
+"sig": "Aqua Oasis Toner|Dive-In Low Molecular Hyaluronic Acid Soothing Cream|Real Hyaluronic Blue 100 Ampoule|Atobarrier 365 Cream|Ceramide Mochi Toner"
 },
 "https://koreanbeautynow.com/skin/sensitive/": {
 "date": "2026-11-19",
 "sig": "Hyaluronic Boom Serum Water Drop|Ceramide Mochi Toner|Atobarrier 365 Cream|Aqua Oasis Toner|Real Hyaluronic Blue 100 Ampoule"
 },
 "https://koreanbeautynow.com/trending/": {
-"date": "2026-12-03",
-"sig": "Red Blemish Clear Soothing Cream EX|에센셜 마스크|Skin Tone Fixing Cover Cushion|Covericious Ultimate White Cushion Air|NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼"
+"date": "2026-12-10",
+"sig": "NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼|Matcha Deeperping Cleansing Milk|Red Blemish Clear Soothing Cream EX|비타 B3 크림|Milk Ceramide Lip Essence"
 },
 "https://koreanbeautynow.com/value/cleansing/": {
 "date": "2026-12-08",
