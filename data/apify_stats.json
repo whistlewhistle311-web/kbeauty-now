@@ -1,11 +1,19 @@
 {
- "at": "2026-12-09T17:20Z",
+ "at": "2026-12-10T07:06Z",
  "actors": [
   {
    "name": "danawa-price-compare",
    "title": "Korea Price Comparison (Danawa) - Naver Shopping Alternative",
    "users30": 2,
    "users": 3,
+   "runs": 28,
+   "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "hwahae-kbeauty-ranking-tracker",
+   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
+   "users30": 1,
+   "users": 2,
    "runs": 28,
    "pricing": "PAY_PER_EVENT"
   },
@@ -18,14 +26,6 @@
    "pricing": "FREE"
   },
   {
-   "name": "hwahae-kbeauty-ranking-tracker",
-   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
-   "users30": 1,
-   "users": 2,
-   "runs": 28,
-   "pricing": "PAY_PER_EVENT"
-  },
-  {
    "name": "naver-shopping-insight-search-trends",
    "title": "Naver DataLab Scraper - Shopping Insight & Keyword Trends API",
    "users30": 1,
@@ -34,19 +34,19 @@
    "pricing": "FREE"
   },
   {
-   "name": "daangn-used-price-index",
-   "title": "Daangn Scraper - Karrot Used Price Index (Korea Second-hand)",
-   "users30": 1,
-   "users": 1,
-   "runs": 30,
-   "pricing": "PAY_PER_EVENT"
-  },
-  {
    "name": "kakao-map-places-api",
    "title": "Kakao Map Scraper - Places Extractor (Official API, No 45 Cap)",
    "users30": 0,
    "users": 1,
    "runs": 2,
+   "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "daangn-used-price-index",
+   "title": "Daangn Scraper - Karrot Used Price Index (Korea Second-hand)",
+   "users30": 1,
+   "users": 1,
+   "runs": 30,
    "pricing": "PAY_PER_EVENT"
   }
  ],
