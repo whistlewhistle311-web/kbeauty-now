@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T07:06Z",
+ "at": "2026-12-11T00:38Z",
  "actors": [
   {
    "name": "danawa-price-compare",
@@ -34,19 +34,19 @@
    "pricing": "FREE"
   },
   {
-   "name": "kakao-map-places-api",
-   "title": "Kakao Map Scraper - Places Extractor (Official API, No 45 Cap)",
-   "users30": 0,
-   "users": 1,
-   "runs": 2,
-   "pricing": "PAY_PER_EVENT"
-  },
-  {
    "name": "daangn-used-price-index",
    "title": "Daangn Scraper - Karrot Used Price Index (Korea Second-hand)",
    "users30": 1,
    "users": 1,
    "runs": 30,
+   "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "kakao-map-places-api",
+   "title": "Kakao Map Scraper - Places Extractor (Official API, No 45 Cap)",
+   "users30": 0,
+   "users": 1,
+   "runs": 2,
    "pricing": "PAY_PER_EVENT"
   }
  ],
