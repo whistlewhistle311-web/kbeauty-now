@@ -4,12 +4,12 @@ I track the public Hwahae top 20s every day. Here is what changed over the last 
 
 **Biggest climbers**
 
-- Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #17 to #9 in Korean serums and essences (4.71, 286 reviews)
-- Rijyueksel 비타 B3 크림: #18 to #14 in Korean moisturizers (4.52, 569 reviews)
-- beplain Milk Ceramide Lip Essence: #15 to #12 in Korean lip products (4.61, 214 reviews)
+- Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #17 to #9 in Korean serums and essences (4.71, 287 reviews)
+- Rijyueksel 비타 B3 크림: #18 to #14 in Korean moisturizers (4.52, 570 reviews)
+- beplain Milk Ceramide Lip Essence: #15 to #12 in Korean lip products (4.61, 213 reviews)
 - Laneige Lip Sleeping Mask EX (Berry): #7 to #5 in Korean lip products (4.48, 3,888 reviews)
-- AMPLE:N Ceramide Shot Ampoule: #9 to #7 in Korean serums and essences (4.53, 10,103 reviews)
-- ShionLe Kelp Collagen Firming Mask: #14 to #12 in Korean face masks (4.59, 1,841 reviews)
+- AMPLE:N Ceramide Shot Ampoule: #9 to #7 in Korean serums and essences (4.53, 10,104 reviews)
+- ShionLe Kelp Collagen Firming Mask: #14 to #12 in Korean face masks (4.59, 1,842 reviews)
 - Parnell Cicamanu Serum Cushion SPF45 PA++ (Shade 21): #18 to #16 in Korean cushion foundations (4.06, 826 reviews)
 
 **New in a top 20**
