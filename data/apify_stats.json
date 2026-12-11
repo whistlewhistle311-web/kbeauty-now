@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T00:38Z",
+ "at": "2026-12-11T15:48Z",
  "actors": [
   {
    "name": "danawa-price-compare",
@@ -8,6 +8,14 @@
    "users": 3,
    "runs": 28,
    "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "naver-shopping-insight-search-trends",
+   "title": "Naver DataLab Scraper - Shopping Insight & Keyword Trends API",
+   "users30": 1,
+   "users": 2,
+   "runs": 30,
+   "pricing": "FREE"
   },
   {
    "name": "hwahae-kbeauty-ranking-tracker",
@@ -23,14 +31,6 @@
    "users30": 1,
    "users": 2,
    "runs": 29,
-   "pricing": "FREE"
-  },
-  {
-   "name": "naver-shopping-insight-search-trends",
-   "title": "Naver DataLab Scraper - Shopping Insight & Keyword Trends API",
-   "users30": 1,
-   "users": 2,
-   "runs": 30,
    "pricing": "FREE"
   },
   {
