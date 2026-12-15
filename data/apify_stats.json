@@ -1,20 +1,12 @@
 {
- "at": "2026-12-14T23:23Z",
+ "at": "2026-12-15T17:02Z",
  "actors": [
   {
    "name": "danawa-price-compare",
    "title": "Korea Price Comparison (Danawa) - Naver Shopping Alternative",
    "users30": 1,
    "users": 2,
-   "runs": 94,
-   "pricing": "PAY_PER_EVENT"
-  },
-  {
-   "name": "hwahae-kbeauty-ranking-tracker",
-   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
-   "users30": 1,
-   "users": 2,
-   "runs": 28,
+   "runs": 95,
    "pricing": "PAY_PER_EVENT"
   },
   {
@@ -32,6 +24,14 @@
    "users": 2,
    "runs": 29,
    "pricing": "FREE"
+  },
+  {
+   "name": "hwahae-kbeauty-ranking-tracker",
+   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
+   "users30": 1,
+   "users": 2,
+   "runs": 28,
+   "pricing": "PAY_PER_EVENT"
   },
   {
    "name": "kakao-map-places-api",
