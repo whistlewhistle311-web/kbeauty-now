@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T14:24:43.744Z",
+ "fetchedAt": "2026-12-17T01:46:55.905Z",
  "rankings": [
   {
    "type": "category",
@@ -19,7 +19,7 @@
      "size": "80ml",
      "priceKrw": 33000,
      "rating": 4.68,
-     "reviews": 19793,
+     "reviews": 19795,
      "url": "https://www.hwahae.co.kr/goods/70740",
      "topics": [
       "Strengthens skin barrier",
@@ -39,7 +39,7 @@
      "size": "500ml",
      "priceKrw": 18000,
      "rating": 4.72,
-     "reviews": 19763,
+     "reviews": 19764,
      "url": "https://www.hwahae.co.kr/goods/77271",
      "topics": [
       "Bouncy / chewy texture",
@@ -79,7 +79,7 @@
      "size": "80ml",
      "priceKrw": 15000,
      "rating": 4.63,
-     "reviews": 52011,
+     "reviews": 52014,
      "url": "https://www.hwahae.co.kr/goods/78537",
      "topics": [
       "Has granules",
@@ -99,7 +99,7 @@
      "size": "210ml",
      "priceKrw": 20000,
      "rating": 4.75,
-     "reviews": 30239,
+     "reviews": 30241,
      "url": "https://www.hwahae.co.kr/goods/26143",
      "topics": [
       "Spreads well",
@@ -109,27 +109,7 @@
     },
     {
      "rank": 6,
-     "delta": 0,
-     "isNew": false,
-     "id": 2153055,
-     "name": "리얼 히알루로닉 블루 100 앰플",
-     "brand": "웰라쥬",
-     "brandEn": "Wellage",
-     "brandOfficial": true,
-     "size": "100ml",
-     "priceKrw": 30000,
-     "rating": 4.65,
-     "reviews": 34976,
-     "url": "https://www.hwahae.co.kr/goods/74253",
-     "topics": [
-      "Fixes inner dryness",
-      "Lightweight",
-      "Non-sticky"
-     ]
-    },
-    {
-     "rank": 7,
-     "delta": 0,
+     "delta": 1,
      "isNew": false,
      "id": 2007562,
      "name": "페이스 앤 바디 로션 포 베이비",
@@ -139,12 +119,32 @@
      "size": "347ml",
      "priceKrw": 45000,
      "rating": 4.8,
-     "reviews": 1448,
+     "reviews": 1454,
      "url": "https://www.hwahae.co.kr/products/2007562",
      "topics": [
       "Comforting",
       "Non-sticky",
       "Absorbs well"
+     ]
+    },
+    {
+     "rank": 7,
+     "delta": -1,
+     "isNew": false,
+     "id": 2153055,
+     "name": "리얼 히알루로닉 블루 100 앰플",
+     "brand": "웰라쥬",
+     "brandEn": "Wellage",
+     "brandOfficial": true,
+     "size": "100ml",
+     "priceKrw": 30000,
+     "rating": 4.65,
+     "reviews": 34981,
+     "url": "https://www.hwahae.co.kr/goods/74253",
+     "topics": [
+      "Fixes inner dryness",
+      "Lightweight",
+      "Non-sticky"
      ]
     },
     {
@@ -159,7 +159,7 @@
      "size": "120 ml",
      "priceKrw": 16000,
      "rating": 4.58,
-     "reviews": 7309,
+     "reviews": 7313,
      "url": "https://www.hwahae.co.kr/goods/68165",
      "topics": [
       "Slippery",
@@ -179,7 +179,7 @@
      "size": "60ml",
      "priceKrw": 28000,
      "rating": 4.59,
-     "reviews": 44641,
+     "reviews": 44643,
      "url": "https://www.hwahae.co.kr/goods/45194",
      "topics": [
       "Glowy",
@@ -199,7 +199,7 @@
      "size": "30 mL / 1.01 fl.oz.",
      "priceKrw": 39000,
      "rating": 4.61,
-     "reviews": 13201,
+     "reviews": 13202,
      "url": "https://www.hwahae.co.kr/goods/69360",
      "topics": [
       "Glowy",
@@ -209,7 +209,47 @@
     },
     {
      "rank": 11,
-     "delta": 0,
+     "delta": 1,
+     "isNew": false,
+     "id": 1880696,
+     "name": "모델링마스크 컵팩 [쿨티트리]",
+     "brand": "린제이",
+     "brandEn": "Lindsay",
+     "brandOfficial": true,
+     "size": "28g",
+     "priceKrw": 4000,
+     "rating": 4.75,
+     "reviews": 23815,
+     "url": "https://www.hwahae.co.kr/goods/66749",
+     "topics": [
+      "Clears breakouts",
+      "Pore care",
+      "No flare-ups"
+     ]
+    },
+    {
+     "rank": 12,
+     "delta": 1,
+     "isNew": false,
+     "id": 1939812,
+     "name": "다이브인 저분자 히알루론산 수딩 크림",
+     "brand": "토리든",
+     "brandEn": "Torriden",
+     "brandOfficial": true,
+     "size": "100 ml / 3.38 fl. oz.",
+     "priceKrw": 24000,
+     "rating": 4.68,
+     "reviews": 28027,
+     "url": "https://www.hwahae.co.kr/goods/69344",
+     "topics": [
+      "Fresh / light",
+      "Lightweight",
+      "Oil-free feel"
+     ]
+    },
+    {
+     "rank": 13,
+     "delta": -2,
      "isNew": false,
      "id": 2203507,
      "name": "오트 미셀라 클렌징밀크",
@@ -228,48 +268,8 @@
      ]
     },
     {
-     "rank": 12,
-     "delta": 0,
-     "isNew": false,
-     "id": 1880696,
-     "name": "모델링마스크 컵팩 [쿨티트리]",
-     "brand": "린제이",
-     "brandEn": "Lindsay",
-     "brandOfficial": true,
-     "size": "28g",
-     "priceKrw": 4000,
-     "rating": 4.75,
-     "reviews": 23816,
-     "url": "https://www.hwahae.co.kr/goods/66749",
-     "topics": [
-      "Clears breakouts",
-      "Pore care",
-      "No flare-ups"
-     ]
-    },
-    {
-     "rank": 13,
-     "delta": 0,
-     "isNew": false,
-     "id": 1939812,
-     "name": "다이브인 저분자 히알루론산 수딩 크림",
-     "brand": "토리든",
-     "brandEn": "Torriden",
-     "brandOfficial": true,
-     "size": "100 ml / 3.38 fl. oz.",
-     "priceKrw": 24000,
-     "rating": 4.68,
-     "reviews": 28023,
-     "url": "https://www.hwahae.co.kr/goods/69344",
-     "topics": [
-      "Fresh / light",
-      "Lightweight",
-      "Oil-free feel"
-     ]
-    },
-    {
      "rank": 14,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2131293,
      "name": "세라마이드 아토 로션",
@@ -289,7 +289,7 @@
     },
     {
      "rank": 15,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2177164,
      "name": "리얼 히알루로닉 수딩 크림",
@@ -299,7 +299,7 @@
      "size": "80ml",
      "priceKrw": 28000,
      "rating": 4.64,
-     "reviews": 4022,
+     "reviews": 4025,
      "url": "https://www.hwahae.co.kr/goods/75134",
      "topics": [
       "Fixes inner dryness",
@@ -309,7 +309,7 @@
     },
     {
      "rank": 16,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2107391,
      "name": "마데카소사이드 에센셜 마스크 [흔적리페어]",
@@ -319,7 +319,7 @@
      "size": "24ml*10매",
      "priceKrw": 20000,
      "rating": 4.7,
-     "reviews": 7828,
+     "reviews": 7829,
      "url": "https://www.hwahae.co.kr/goods/79366",
      "topics": [
       "Clears breakouts",
@@ -329,7 +329,7 @@
     },
     {
      "rank": 17,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 1841507,
      "name": "세이프 미 릴리프 모이스처 클렌징 밀크",
@@ -339,7 +339,7 @@
      "size": "200ml",
      "priceKrw": 24000,
      "rating": 4.67,
-     "reviews": 9571,
+     "reviews": 9572,
      "url": "https://www.hwahae.co.kr/goods/78129",
      "topics": [
       "No breakouts",
@@ -359,7 +359,7 @@
      "size": "200ml",
      "priceKrw": 15000,
      "rating": 4.43,
-     "reviews": 95604,
+     "reviews": 95605,
      "url": "https://www.hwahae.co.kr/goods/48436",
      "topics": [
       "Exfoliates well",
@@ -379,7 +379,7 @@
      "size": "150 ml / 5.07 fl. oz.",
      "priceKrw": 15000,
      "rating": 4.72,
-     "reviews": 15935,
+     "reviews": 15936,
      "url": "https://www.hwahae.co.kr/goods/80000",
      "topics": [
       "Hydrating",
@@ -389,7 +389,7 @@
     },
     {
      "rank": 20,
-     "delta": 2,
+     "delta": 0,
      "isNew": false,
      "id": 2205251,
      "name": "다이브인 저분자 히알루론산 세럼",
@@ -399,7 +399,7 @@
      "size": "50 ml / 1.69 fl. oz.",
      "priceKrw": 22000,
      "rating": 4.73,
-     "reviews": 88023,
+     "reviews": 88036,
      "url": "https://www.hwahae.co.kr/goods/79352",
      "topics": [
       "Hydrating",
@@ -427,7 +427,7 @@
      "size": "80ml",
      "priceKrw": 33000,
      "rating": 4.68,
-     "reviews": 19793,
+     "reviews": 19795,
      "url": "https://www.hwahae.co.kr/goods/70740",
      "topics": [
       "Strengthens skin barrier",
@@ -447,7 +447,7 @@
      "size": "500ml",
      "priceKrw": 18000,
      "rating": 4.72,
-     "reviews": 19763,
+     "reviews": 19764,
      "url": "https://www.hwahae.co.kr/goods/77271",
      "topics": [
       "Bouncy / chewy texture",
@@ -487,7 +487,7 @@
      "size": "210ml",
      "priceKrw": 20000,
      "rating": 4.75,
-     "reviews": 30239,
+     "reviews": 30241,
      "url": "https://www.hwahae.co.kr/goods/26143",
      "topics": [
       "Spreads well",
@@ -497,27 +497,7 @@
     },
     {
      "rank": 5,
-     "delta": 0,
-     "isNew": false,
-     "id": 2153055,
-     "name": "리얼 히알루로닉 블루 100 앰플",
-     "brand": "웰라쥬",
-     "brandEn": "Wellage",
-     "brandOfficial": true,
-     "size": "100ml",
-     "priceKrw": 30000,
-     "rating": 4.65,
-     "reviews": 34976,
-     "url": "https://www.hwahae.co.kr/goods/74253",
-     "topics": [
-      "Fixes inner dryness",
-      "Lightweight",
-      "Non-sticky"
-     ]
-    },
-    {
-     "rank": 6,
-     "delta": 0,
+     "delta": 1,
      "isNew": false,
      "id": 2007562,
      "name": "페이스 앤 바디 로션 포 베이비",
@@ -527,12 +507,32 @@
      "size": "347ml",
      "priceKrw": 45000,
      "rating": 4.8,
-     "reviews": 1448,
+     "reviews": 1454,
      "url": "https://www.hwahae.co.kr/products/2007562",
      "topics": [
       "Comforting",
       "Non-sticky",
       "Absorbs well"
+     ]
+    },
+    {
+     "rank": 6,
+     "delta": -1,
+     "isNew": false,
+     "id": 2153055,
+     "name": "리얼 히알루로닉 블루 100 앰플",
+     "brand": "웰라쥬",
+     "brandEn": "Wellage",
+     "brandOfficial": true,
+     "size": "100ml",
+     "priceKrw": 30000,
+     "rating": 4.65,
+     "reviews": 34981,
+     "url": "https://www.hwahae.co.kr/goods/74253",
+     "topics": [
+      "Fixes inner dryness",
+      "Lightweight",
+      "Non-sticky"
      ]
     },
     {
@@ -547,7 +547,7 @@
      "size": "60ml",
      "priceKrw": 28000,
      "rating": 4.59,
-     "reviews": 44640,
+     "reviews": 44643,
      "url": "https://www.hwahae.co.kr/goods/45194",
      "topics": [
       "Glowy",
@@ -567,7 +567,7 @@
      "size": "30 mL / 1.01 fl.oz.",
      "priceKrw": 39000,
      "rating": 4.61,
-     "reviews": 13201,
+     "reviews": 13202,
      "url": "https://www.hwahae.co.kr/goods/69360",
      "topics": [
       "Glowy",
@@ -587,7 +587,7 @@
      "size": "100 ml / 3.38 fl. oz.",
      "priceKrw": 24000,
      "rating": 4.68,
-     "reviews": 28023,
+     "reviews": 28027,
      "url": "https://www.hwahae.co.kr/goods/69344",
      "topics": [
       "Fresh / light",
@@ -597,7 +597,7 @@
     },
     {
      "rank": 10,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2131293,
      "name": "세라마이드 아토 로션",
@@ -617,7 +617,7 @@
     },
     {
      "rank": 11,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2177164,
      "name": "리얼 히알루로닉 수딩 크림",
@@ -627,7 +627,7 @@
      "size": "80ml",
      "priceKrw": 28000,
      "rating": 4.64,
-     "reviews": 4022,
+     "reviews": 4025,
      "url": "https://www.hwahae.co.kr/goods/75134",
      "topics": [
       "Fixes inner dryness",
@@ -647,7 +647,7 @@
      "size": "200ml",
      "priceKrw": 15000,
      "rating": 4.43,
-     "reviews": 95604,
+     "reviews": 95605,
      "url": "https://www.hwahae.co.kr/goods/48436",
      "topics": [
       "Exfoliates well",
@@ -657,7 +657,7 @@
     },
     {
      "rank": 13,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2205251,
      "name": "다이브인 저분자 히알루론산 세럼",
@@ -667,7 +667,7 @@
      "size": "50 ml / 1.69 fl. oz.",
      "priceKrw": 22000,
      "rating": 4.73,
-     "reviews": 88023,
+     "reviews": 88036,
      "url": "https://www.hwahae.co.kr/goods/79352",
      "topics": [
       "Hydrating",
@@ -677,6 +677,26 @@
     },
     {
      "rank": 14,
+     "delta": 3,
+     "isNew": false,
+     "id": 2195805,
+     "name": "레드 블레미쉬 클리어 수딩 크림 EX",
+     "brand": "닥터지",
+     "brandEn": "Dr.G",
+     "brandOfficial": true,
+     "size": "70ml",
+     "priceKrw": 38000,
+     "rating": 4.67,
+     "reviews": 44426,
+     "url": "https://www.hwahae.co.kr/goods/80688",
+     "topics": [
+      "Soothing",
+      "Lightweight",
+      "Non-sticky"
+     ]
+    },
+    {
+     "rank": 15,
      "delta": -1,
      "isNew": false,
      "id": 2130253,
@@ -687,7 +707,7 @@
      "size": "60mL / 2.02 fl. oz.",
      "priceKrw": 32000,
      "rating": 4.65,
-     "reviews": 5726,
+     "reviews": 5728,
      "url": "https://www.hwahae.co.kr/goods/70767",
      "topics": [
       "Glowy",
@@ -696,8 +716,8 @@
      ]
     },
     {
-     "rank": 15,
-     "delta": 0,
+     "rank": 16,
+     "delta": -1,
      "isNew": false,
      "id": 1984093,
      "name": "다이브인 저분자 히알루론산 크림",
@@ -707,7 +727,7 @@
      "size": "80 ml / 2.70 fl. oz.",
      "priceKrw": 21000,
      "rating": 4.62,
-     "reviews": 26638,
+     "reviews": 26642,
      "url": "https://www.hwahae.co.kr/goods/46604",
      "topics": [
       "Fresh / light",
@@ -716,8 +736,8 @@
      ]
     },
     {
-     "rank": 16,
-     "delta": 0,
+     "rank": 17,
+     "delta": -1,
      "isNew": false,
      "id": 2001721,
      "name": "아쿠아 스쿠알란 세럼",
@@ -727,7 +747,7 @@
      "size": "50ml",
      "priceKrw": 21000,
      "rating": 4.71,
-     "reviews": 12312,
+     "reviews": 12314,
      "url": "https://www.hwahae.co.kr/goods/45153",
      "topics": [
       "Bouncy / chewy texture",
@@ -736,28 +756,8 @@
      ]
     },
     {
-     "rank": 17,
-     "delta": 1,
-     "isNew": false,
-     "id": 2195805,
-     "name": "레드 블레미쉬 클리어 수딩 크림 EX",
-     "brand": "닥터지",
-     "brandEn": "Dr.G",
-     "brandOfficial": true,
-     "size": "70ml",
-     "priceKrw": 38000,
-     "rating": 4.67,
-     "reviews": 44424,
-     "url": "https://www.hwahae.co.kr/goods/80688",
-     "topics": [
-      "Soothing",
-      "Lightweight",
-      "Non-sticky"
-     ]
-    },
-    {
      "rank": 18,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2208708,
      "name": "301 수분 크림",
@@ -834,7 +834,7 @@
      "size": "500ml",
      "priceKrw": 18000,
      "rating": 4.72,
-     "reviews": 19763,
+     "reviews": 19764,
      "url": "https://www.hwahae.co.kr/goods/77271",
      "topics": [
       "Bouncy / chewy texture",
@@ -854,7 +854,7 @@
      "size": "210ml",
      "priceKrw": 20000,
      "rating": 4.75,
-     "reviews": 30239,
+     "reviews": 30241,
      "url": "https://www.hwahae.co.kr/goods/26143",
      "topics": [
       "Spreads well",
@@ -874,7 +874,7 @@
      "size": "200ml",
      "priceKrw": 15000,
      "rating": 4.43,
-     "reviews": 95604,
+     "reviews": 95605,
      "url": "https://www.hwahae.co.kr/goods/48436",
      "topics": [
       "Exfoliates well",
@@ -884,7 +884,7 @@
     },
     {
      "rank": 4,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2206999,
      "name": "다이브인 저분자 히알루론산 토너",
@@ -894,7 +894,7 @@
      "size": "300 ml / 10.14 fl. oz.",
      "priceKrw": 21000,
      "rating": 4.81,
-     "reviews": 37338,
+     "reviews": 37340,
      "url": "https://www.hwahae.co.kr/goods/79631",
      "topics": [
       "Absorbs well",
@@ -904,7 +904,7 @@
     },
     {
      "rank": 5,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2017136,
      "name": "초저분자 히아루론산 토너",
@@ -914,7 +914,7 @@
      "size": "300 ml / 10.14 fl. oz.",
      "priceKrw": 21000,
      "rating": 4.7,
-     "reviews": 10013,
+     "reviews": 10015,
      "url": "https://www.hwahae.co.kr/goods/62479",
      "topics": [
       "Fixes inner dryness",
@@ -1001,7 +1001,27 @@
     },
     {
      "rank": 10,
-     "delta": 0,
+     "delta": 1,
+     "isNew": false,
+     "id": 2004646,
+     "name": "어성초 진정해 수분 토너",
+     "brand": "프리메이",
+     "brandEn": "Peurimei",
+     "brandOfficial": false,
+     "size": "350ml/ 11.83 fl. oz.",
+     "priceKrw": 28000,
+     "rating": 4.68,
+     "reviews": 3876,
+     "url": "https://www.hwahae.co.kr/goods/59874",
+     "topics": [
+      "Soothing",
+      "Absorbs well",
+      "Lightweight"
+     ]
+    },
+    {
+     "rank": 11,
+     "delta": -1,
      "isNew": false,
      "id": 2207006,
      "name": "데이 발란스 플러스 토너",
@@ -1016,26 +1036,6 @@
      "topics": [
       "Non-sticky",
       "Breathable",
-      "Lightweight"
-     ]
-    },
-    {
-     "rank": 11,
-     "delta": 0,
-     "isNew": false,
-     "id": 2004646,
-     "name": "어성초 진정해 수분 토너",
-     "brand": "프리메이",
-     "brandEn": "Peurimei",
-     "brandOfficial": false,
-     "size": "350ml/ 11.83 fl. oz.",
-     "priceKrw": 28000,
-     "rating": 4.68,
-     "reviews": 3875,
-     "url": "https://www.hwahae.co.kr/goods/59874",
-     "topics": [
-      "Soothing",
-      "Absorbs well",
       "Lightweight"
      ]
     },
@@ -1061,27 +1061,7 @@
     },
     {
      "rank": 13,
-     "delta": 0,
-     "isNew": false,
-     "id": 2108567,
-     "name": "나인 토너",
-     "brand": "닥터트웬티프로젝트",
-     "brandEn": "Dakteoteuwenti Project",
-     "brandOfficial": true,
-     "size": "300ml",
-     "priceKrw": 29000,
-     "rating": 4.63,
-     "reviews": 2266,
-     "url": "https://www.hwahae.co.kr/goods/70460",
-     "topics": [
-      "Absorbs well",
-      "Lightweight",
-      "Non-sticky"
-     ]
-    },
-    {
-     "rank": 14,
-     "delta": 0,
+     "delta": 1,
      "isNew": false,
      "id": 2059964,
      "name": "리얼 히알루로닉 토너",
@@ -1100,28 +1080,28 @@
      ]
     },
     {
-     "rank": 15,
-     "delta": 0,
+     "rank": 14,
+     "delta": -1,
      "isNew": false,
-     "id": 1835492,
-     "name": "다이브인 저분자 히알루론산 스킨부스터",
-     "brand": "토리든",
-     "brandEn": "Torriden",
+     "id": 2108567,
+     "name": "나인 토너",
+     "brand": "닥터트웬티프로젝트",
+     "brandEn": "Dakteoteuwenti Project",
      "brandOfficial": true,
-     "size": "200ml",
-     "priceKrw": 18000,
-     "rating": 4.64,
-     "reviews": 3311,
-     "url": "https://www.hwahae.co.kr/products/1835492",
+     "size": "300ml",
+     "priceKrw": 29000,
+     "rating": 4.63,
+     "reviews": 2267,
+     "url": "https://www.hwahae.co.kr/goods/70460",
      "topics": [
-      "Fixes inner dryness",
-      "Moisturizing",
-      "Absorbs well"
+      "Absorbs well",
+      "Lightweight",
+      "Non-sticky"
      ]
     },
     {
-     "rank": 16,
-     "delta": 0,
+     "rank": 15,
+     "delta": 1,
      "isNew": false,
      "id": 2088923,
      "name": "플로라글로우 로즈 리퀴드 마스크",
@@ -1140,8 +1120,8 @@
      ]
     },
     {
-     "rank": 17,
-     "delta": 0,
+     "rank": 16,
+     "delta": 1,
      "isNew": false,
      "id": 2190667,
      "name": "레드 블레미쉬 10-시카 캡슐 수딩 토너",
@@ -1160,8 +1140,47 @@
      ]
     },
     {
+     "rank": 17,
+     "delta": 2,
+     "isNew": false,
+     "id": 2120353,
+     "name": "녹두 모공 클리어링 라하 토너",
+     "brand": "비플레인",
+     "brandEn": "beplain",
+     "brandOfficial": true,
+     "size": "265ml",
+     "priceKrw": 24000,
+     "rating": 4.6,
+     "reviews": 721,
+     "url": "https://www.hwahae.co.kr/goods/66717",
+     "topics": [
+      "Pore care",
+      "Exfoliates well"
+     ]
+    },
+    {
      "rank": 18,
      "delta": 2,
+     "isNew": false,
+     "id": 2018734,
+     "name": "시카테롤 토너",
+     "brand": "비플레인",
+     "brandEn": "beplain",
+     "brandOfficial": true,
+     "size": "200ml",
+     "priceKrw": 24000,
+     "rating": 4.71,
+     "reviews": 2716,
+     "url": "https://www.hwahae.co.kr/goods/53048",
+     "topics": [
+      "Soothing",
+      "Clears breakouts",
+      "Absorbs well"
+     ]
+    },
+    {
+     "rank": 19,
+     "delta": -1,
      "isNew": false,
      "id": 1895356,
      "name": "어성초 카밍 토너 스킨 부스터",
@@ -1180,42 +1199,23 @@
      ]
     },
     {
-     "rank": 19,
-     "delta": -1,
-     "isNew": false,
-     "id": 2120353,
-     "name": "녹두 모공 클리어링 라하 토너",
-     "brand": "비플레인",
-     "brandEn": "beplain",
-     "brandOfficial": true,
-     "size": "265ml",
-     "priceKrw": 24000,
-     "rating": 4.6,
-     "reviews": 721,
-     "url": "https://www.hwahae.co.kr/goods/66717",
-     "topics": [
-      "Pore care",
-      "Exfoliates well"
-     ]
-    },
-    {
      "rank": 20,
-     "delta": -1,
+     "delta": 1,
      "isNew": false,
-     "id": 2018734,
-     "name": "시카테롤 토너",
-     "brand": "비플레인",
-     "brandEn": "beplain",
+     "id": 2202284,
+     "name": "아토베리어365 캡슐 토너",
+     "brand": "에스트라",
+     "brandEn": "Aestura",
      "brandOfficial": true,
-     "size": "200ml",
-     "priceKrw": 24000,
-     "rating": 4.71,
-     "reviews": 2716,
-     "url": "https://www.hwahae.co.kr/goods/53048",
+     "size": "300ML",
+     "priceKrw": 30000,
+     "rating": 4.73,
+     "reviews": 138,
+     "url": "https://www.hwahae.co.kr/goods/78579",
      "topics": [
-      "Soothing",
-      "Clears breakouts",
-      "Absorbs well"
+      "Has granules",
+      "Moisturizing",
+      "Fixes inner dryness"
      ]
     }
    ]
@@ -1258,7 +1258,7 @@
      "size": "100ml",
      "priceKrw": 30000,
      "rating": 4.65,
-     "reviews": 34976,
+     "reviews": 34981,
      "url": "https://www.hwahae.co.kr/goods/74253",
      "topics": [
       "Fixes inner dryness",
@@ -1278,7 +1278,7 @@
      "size": "30 mL / 1.01 fl.oz.",
      "priceKrw": 39000,
      "rating": 4.61,
-     "reviews": 13201,
+     "reviews": 13202,
      "url": "https://www.hwahae.co.kr/goods/69360",
      "topics": [
       "Glowy",
@@ -1298,7 +1298,7 @@
      "size": "50 ml / 1.69 fl. oz.",
      "priceKrw": 22000,
      "rating": 4.73,
-     "reviews": 88023,
+     "reviews": 88036,
      "url": "https://www.hwahae.co.kr/goods/79352",
      "topics": [
       "Hydrating",
@@ -1318,7 +1318,7 @@
      "size": "50ml",
      "priceKrw": 21000,
      "rating": 4.71,
-     "reviews": 12312,
+     "reviews": 12314,
      "url": "https://www.hwahae.co.kr/goods/45153",
      "topics": [
       "Bouncy / chewy texture",
@@ -1349,45 +1349,6 @@
      "rank": 7,
      "delta": 2,
      "isNew": false,
-     "id": 1815817,
-     "name": "세라마이드샷 앰플",
-     "brand": "앰플엔",
-     "brandEn": "Aempeuren",
-     "brandOfficial": false,
-     "size": "30ml",
-     "priceKrw": 43000,
-     "rating": 4.53,
-     "reviews": 10113,
-     "url": "https://www.hwahae.co.kr/goods/35355",
-     "topics": [
-      "Strengthens skin barrier",
-      "Fixes inner dryness",
-      "Bouncy / chewy texture"
-     ]
-    },
-    {
-     "rank": 8,
-     "delta": 0,
-     "isNew": false,
-     "id": 1863382,
-     "name": "아쿠아 콜라겐 펩타이드 트리플 젤 에센스",
-     "brand": "에스네이처",
-     "brandEn": "S.NATURE",
-     "brandOfficial": true,
-     "size": "50ml",
-     "priceKrw": 43000,
-     "rating": 4.64,
-     "reviews": 19484,
-     "url": "https://www.hwahae.co.kr/goods/7130",
-     "topics": [
-      "Bouncy / chewy texture",
-      "No breakouts"
-     ]
-    },
-    {
-     "rank": 9,
-     "delta": 8,
-     "isNew": false,
      "id": 2209739,
      "name": "NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼",
      "brand": "닥터이쿠아",
@@ -1405,8 +1366,67 @@
      ]
     },
     {
+     "rank": 8,
+     "delta": 15,
+     "isNew": false,
+     "id": 2209850,
+     "name": "코어3 세럼",
+     "brand": "에포셀",
+     "brandEn": "Eposel",
+     "brandOfficial": false,
+     "size": "30ml",
+     "priceKrw": 42000,
+     "rating": 4.67,
+     "reviews": 384,
+     "url": "https://www.hwahae.co.kr/goods/80844",
+     "topics": [
+      "Spreads well",
+      "Non-sticky",
+      "Moisturizing"
+     ]
+    },
+    {
+     "rank": 9,
+     "delta": -2,
+     "isNew": false,
+     "id": 1815817,
+     "name": "세라마이드샷 앰플",
+     "brand": "앰플엔",
+     "brandEn": "Aempeuren",
+     "brandOfficial": false,
+     "size": "30ml",
+     "priceKrw": 43000,
+     "rating": 4.53,
+     "reviews": 10113,
+     "url": "https://www.hwahae.co.kr/goods/35355",
+     "topics": [
+      "Strengthens skin barrier",
+      "Fixes inner dryness",
+      "Bouncy / chewy texture"
+     ]
+    },
+    {
      "rank": 10,
-     "delta": -3,
+     "delta": -2,
+     "isNew": false,
+     "id": 1863382,
+     "name": "아쿠아 콜라겐 펩타이드 트리플 젤 에센스",
+     "brand": "에스네이처",
+     "brandEn": "S.NATURE",
+     "brandOfficial": true,
+     "size": "50ml",
+     "priceKrw": 43000,
+     "rating": 4.64,
+     "reviews": 19486,
+     "url": "https://www.hwahae.co.kr/goods/7130",
+     "topics": [
+      "Bouncy / chewy texture",
+      "No breakouts"
+     ]
+    },
+    {
+     "rank": 11,
+     "delta": -1,
      "isNew": false,
      "id": 2116913,
      "name": "니오좀 판테놀 5% 세럼",
@@ -1425,7 +1445,7 @@
      ]
     },
     {
-     "rank": 11,
+     "rank": 12,
      "delta": -1,
      "isNew": false,
      "id": 2096686,
@@ -1436,7 +1456,7 @@
      "size": "40ml",
      "priceKrw": 22000,
      "rating": 4.36,
-     "reviews": 9381,
+     "reviews": 9385,
      "url": "https://www.hwahae.co.kr/goods/66348",
      "topics": [
       "Clears breakouts",
@@ -1445,8 +1465,8 @@
      ]
     },
     {
-     "rank": 12,
-     "delta": 1,
+     "rank": 13,
+     "delta": -1,
      "isNew": false,
      "id": 2058844,
      "name": "더 6 펩타이드 스킨 부스터 세럼",
@@ -1456,37 +1476,17 @@
      "size": "150ml",
      "priceKrw": 23000,
      "rating": 4.64,
-     "reviews": 4558,
+     "reviews": 4559,
      "url": "https://www.hwahae.co.kr/goods/57560",
      "topics": [
       "Lightweight",
-      "Improves texture",
-      "Fixes inner dryness"
-     ]
-    },
-    {
-     "rank": 13,
-     "delta": -2,
-     "isNew": false,
-     "id": 2041191,
-     "name": "데일리 컨셔스 세럼",
-     "brand": "쓰리노프",
-     "brandEn": "Sseurinopeu",
-     "brandOfficial": false,
-     "size": "55 mL / 1.86 fl. oz.",
-     "priceKrw": 42000,
-     "rating": 4.62,
-     "reviews": 2298,
-     "url": "https://www.hwahae.co.kr/goods/72703",
-     "topics": [
-      "Comforting",
-      "Bouncy / chewy texture",
-      "Non-irritating"
+      "Fixes inner dryness",
+      "Improves texture"
      ]
     },
     {
      "rank": 14,
-     "delta": -2,
+     "delta": 0,
      "isNew": false,
      "id": 1895405,
      "name": "아토베리어365 하이드로 에센스",
@@ -1506,6 +1506,26 @@
     },
     {
      "rank": 15,
+     "delta": -2,
+     "isNew": false,
+     "id": 2041191,
+     "name": "데일리 컨셔스 세럼",
+     "brand": "쓰리노프",
+     "brandEn": "Sseurinopeu",
+     "brandOfficial": false,
+     "size": "55 mL / 1.86 fl. oz.",
+     "priceKrw": 42000,
+     "rating": 4.62,
+     "reviews": 2298,
+     "url": "https://www.hwahae.co.kr/goods/72703",
+     "topics": [
+      "Comforting",
+      "Bouncy / chewy texture",
+      "Non-irritating"
+     ]
+    },
+    {
+     "rank": 16,
      "delta": -1,
      "isNew": false,
      "id": 2209011,
@@ -1525,7 +1545,7 @@
      ]
     },
     {
-     "rank": 16,
+     "rank": 17,
      "delta": -1,
      "isNew": false,
      "id": 2148589,
@@ -1536,7 +1556,7 @@
      "size": "40ml",
      "priceKrw": 22000,
      "rating": 4.52,
-     "reviews": 2212,
+     "reviews": 2211,
      "url": "https://www.hwahae.co.kr/goods/78735",
      "topics": [
       "Pore care",
@@ -1544,27 +1564,8 @@
      ]
     },
     {
-     "rank": 17,
-     "delta": -1,
-     "isNew": false,
-     "id": 2207886,
-     "name": "바이오 리페어 앰플",
-     "brand": "시아베리어",
-     "brandEn": "Siaberieo",
-     "brandOfficial": false,
-     "size": "45ml",
-     "priceKrw": 40000,
-     "rating": 4.58,
-     "reviews": 631,
-     "url": "https://www.hwahae.co.kr/goods/79068",
-     "topics": [
-      "Comforting",
-      "Moisturizing"
-     ]
-    },
-    {
      "rank": 18,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2169823,
      "name": "나이아신아마이드 20% 세럼",
@@ -1582,6 +1583,25 @@
     },
     {
      "rank": 19,
+     "delta": -2,
+     "isNew": false,
+     "id": 2207886,
+     "name": "바이오 리페어 앰플",
+     "brand": "시아베리어",
+     "brandEn": "Siaberieo",
+     "brandOfficial": false,
+     "size": "45ml",
+     "priceKrw": 40000,
+     "rating": 4.58,
+     "reviews": 631,
+     "url": "https://www.hwahae.co.kr/goods/79068",
+     "topics": [
+      "Comforting",
+      "Moisturizing"
+     ]
+    },
+    {
+     "rank": 20,
      "delta": -1,
      "isNew": false,
      "id": 2197265,
@@ -1597,26 +1617,6 @@
      "topics": [
       "Pore care",
       "Improves texture"
-     ]
-    },
-    {
-     "rank": 20,
-     "delta": 0,
-     "isNew": false,
-     "id": 1996087,
-     "name": "노스카나인 트러블 세럼",
-     "brand": "파티온",
-     "brandEn": "Fation",
-     "brandOfficial": true,
-     "size": "30 ml / 1.01 fl. oz.",
-     "priceKrw": 24000,
-     "rating": 4.51,
-     "reviews": 10569,
-     "url": "https://www.hwahae.co.kr/goods/42370",
-     "topics": [
-      "Clears breakouts",
-      "Soothing",
-      "No flare-ups"
      ]
     }
    ]
@@ -1639,7 +1639,7 @@
      "size": "80ml",
      "priceKrw": 33000,
      "rating": 4.68,
-     "reviews": 19793,
+     "reviews": 19795,
      "url": "https://www.hwahae.co.kr/goods/70740",
      "topics": [
       "Strengthens skin barrier",
@@ -1659,7 +1659,7 @@
      "size": "60ml",
      "priceKrw": 28000,
      "rating": 4.59,
-     "reviews": 44641,
+     "reviews": 44643,
      "url": "https://www.hwahae.co.kr/goods/45194",
      "topics": [
       "Glowy",
@@ -1679,7 +1679,7 @@
      "size": "100 ml / 3.38 fl. oz.",
      "priceKrw": 24000,
      "rating": 4.68,
-     "reviews": 28023,
+     "reviews": 28027,
      "url": "https://www.hwahae.co.kr/goods/69344",
      "topics": [
       "Fresh / light",
@@ -1699,7 +1699,7 @@
      "size": "80ml",
      "priceKrw": 28000,
      "rating": 4.64,
-     "reviews": 4022,
+     "reviews": 4025,
      "url": "https://www.hwahae.co.kr/goods/75134",
      "topics": [
       "Fixes inner dryness",
@@ -1709,47 +1709,7 @@
     },
     {
      "rank": 5,
-     "delta": 0,
-     "isNew": false,
-     "id": 2130253,
-     "name": "PDRN 히알루론산 100 수분 크림",
-     "brand": "아누아",
-     "brandEn": "Anua",
-     "brandOfficial": false,
-     "size": "60mL / 2.02 fl. oz.",
-     "priceKrw": 32000,
-     "rating": 4.65,
-     "reviews": 5726,
-     "url": "https://www.hwahae.co.kr/goods/70767",
-     "topics": [
-      "Glowy",
-      "Absorbs well",
-      "Fixes inner dryness"
-     ]
-    },
-    {
-     "rank": 6,
-     "delta": 0,
-     "isNew": false,
-     "id": 1984093,
-     "name": "다이브인 저분자 히알루론산 크림",
-     "brand": "토리든",
-     "brandEn": "Torriden",
-     "brandOfficial": true,
-     "size": "80 ml / 2.70 fl. oz.",
-     "priceKrw": 21000,
-     "rating": 4.62,
-     "reviews": 26638,
-     "url": "https://www.hwahae.co.kr/goods/46604",
-     "topics": [
-      "Fresh / light",
-      "Lightweight",
-      "Oil-free feel"
-     ]
-    },
-    {
-     "rank": 7,
-     "delta": 1,
+     "delta": 2,
      "isNew": false,
      "id": 2195805,
      "name": "레드 블레미쉬 클리어 수딩 크림 EX",
@@ -1759,7 +1719,7 @@
      "size": "70ml",
      "priceKrw": 38000,
      "rating": 4.67,
-     "reviews": 44424,
+     "reviews": 44426,
      "url": "https://www.hwahae.co.kr/goods/80688",
      "topics": [
       "Soothing",
@@ -1768,8 +1728,48 @@
      ]
     },
     {
-     "rank": 8,
+     "rank": 6,
      "delta": -1,
+     "isNew": false,
+     "id": 2130253,
+     "name": "PDRN 히알루론산 100 수분 크림",
+     "brand": "아누아",
+     "brandEn": "Anua",
+     "brandOfficial": false,
+     "size": "60mL / 2.02 fl. oz.",
+     "priceKrw": 32000,
+     "rating": 4.65,
+     "reviews": 5728,
+     "url": "https://www.hwahae.co.kr/goods/70767",
+     "topics": [
+      "Glowy",
+      "Absorbs well",
+      "Fixes inner dryness"
+     ]
+    },
+    {
+     "rank": 7,
+     "delta": -1,
+     "isNew": false,
+     "id": 1984093,
+     "name": "다이브인 저분자 히알루론산 크림",
+     "brand": "토리든",
+     "brandEn": "Torriden",
+     "brandOfficial": true,
+     "size": "80 ml / 2.70 fl. oz.",
+     "priceKrw": 21000,
+     "rating": 4.62,
+     "reviews": 26642,
+     "url": "https://www.hwahae.co.kr/goods/46604",
+     "topics": [
+      "Fresh / light",
+      "Lightweight",
+      "Oil-free feel"
+     ]
+    },
+    {
+     "rank": 8,
+     "delta": 0,
      "isNew": false,
      "id": 2208708,
      "name": "301 수분 크림",
@@ -1819,7 +1819,7 @@
      "priceKrw": 31000,
      "rating": 4.39,
      "reviews": 43292,
-     "url": "https://www.hwahae.co.kr/goods/75590",
+     "url": "https://www.hwahae.co.kr/goods/75592",
      "topics": [
       "Fresh / light",
       "Soothing",
@@ -1829,6 +1829,24 @@
     {
      "rank": 11,
      "delta": 1,
+     "isNew": false,
+     "id": 1977279,
+     "name": "MLE 크림",
+     "brand": "아토팜",
+     "brandEn": "Atopalm",
+     "brandOfficial": true,
+     "size": "160ml",
+     "priceKrw": 50000,
+     "rating": 4.76,
+     "reviews": 4855,
+     "url": "https://www.hwahae.co.kr/goods/74199",
+     "topics": [
+      "Non-irritating"
+     ]
+    },
+    {
+     "rank": 12,
+     "delta": -1,
      "isNew": false,
      "id": 2209415,
      "name": "리바이탈 어드밴스드 크림",
@@ -1846,26 +1864,8 @@
      ]
     },
     {
-     "rank": 12,
-     "delta": -1,
-     "isNew": false,
-     "id": 1977279,
-     "name": "MLE 크림",
-     "brand": "아토팜",
-     "brandEn": "Atopalm",
-     "brandOfficial": true,
-     "size": "160ml",
-     "priceKrw": 50000,
-     "rating": 4.76,
-     "reviews": 4855,
-     "url": "https://www.hwahae.co.kr/goods/74199",
-     "topics": [
-      "Non-irritating"
-     ]
-    },
-    {
      "rank": 13,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2209413,
      "name": "카밍 클리어 크림",
@@ -1885,7 +1885,26 @@
     },
     {
      "rank": 14,
-     "delta": 4,
+     "delta": 1,
+     "isNew": false,
+     "id": 2091467,
+     "name": "진정한 수분크림",
+     "brand": "프리메이",
+     "brandEn": "Peurimei",
+     "brandOfficial": false,
+     "size": "100ml",
+     "priceKrw": 28000,
+     "rating": 4.59,
+     "reviews": 6433,
+     "url": "https://www.hwahae.co.kr/goods/61437",
+     "topics": [
+      "Lightweight",
+      "Fresh / light"
+     ]
+    },
+    {
+     "rank": 15,
+     "delta": -1,
      "isNew": false,
      "id": 2209414,
      "name": "비타 B3 크림",
@@ -1904,46 +1923,8 @@
      ]
     },
     {
-     "rank": 15,
-     "delta": -2,
-     "isNew": false,
-     "id": 2091467,
-     "name": "진정한 수분크림",
-     "brand": "프리메이",
-     "brandEn": "Peurimei",
-     "brandOfficial": false,
-     "size": "100ml",
-     "priceKrw": 28000,
-     "rating": 4.59,
-     "reviews": 6430,
-     "url": "https://www.hwahae.co.kr/goods/61437",
-     "topics": [
-      "Lightweight",
-      "Fresh / light"
-     ]
-    },
-    {
      "rank": 16,
-     "delta": -1,
-     "isNew": false,
-     "id": 1980809,
-     "name": "판테놀 크림",
-     "brand": "아토팜",
-     "brandEn": "Atopalm",
-     "brandOfficial": true,
-     "size": "80ml",
-     "priceKrw": 38000,
-     "rating": 4.73,
-     "reviews": 1631,
-     "url": "https://www.hwahae.co.kr/goods/74206",
-     "topics": [
-      "Soothing",
-      "Comforting"
-     ]
-    },
-    {
-     "rank": 17,
-     "delta": -1,
+     "delta": 1,
      "isNew": false,
      "id": 2017083,
      "name": "밸런스풀 시카 진정 크림",
@@ -1962,28 +1943,27 @@
      ]
     },
     {
-     "rank": 18,
+     "rank": 17,
      "delta": -1,
      "isNew": false,
-     "id": 1995168,
-     "name": "인테카 수딩 크림",
-     "brand": "메이크프렘",
-     "brandEn": "make p:rem",
+     "id": 1980809,
+     "name": "판테놀 크림",
+     "brand": "아토팜",
+     "brandEn": "Atopalm",
      "brandOfficial": true,
      "size": "80ml",
-     "priceKrw": 32000,
-     "rating": 4.62,
-     "reviews": 7094,
-     "url": "https://www.hwahae.co.kr/goods/76353",
+     "priceKrw": 38000,
+     "rating": 4.73,
+     "reviews": 1631,
+     "url": "https://www.hwahae.co.kr/goods/74206",
      "topics": [
       "Soothing",
-      "Clears breakouts",
-      "Lightweight"
+      "Comforting"
      ]
     },
     {
-     "rank": 19,
-     "delta": 0,
+     "rank": 18,
+     "delta": 1,
      "isNew": false,
      "id": 1896937,
      "name": "마다가스카르 리얼 수분크림",
@@ -1999,6 +1979,26 @@
       "Oil-free feel",
       "Lightweight",
       "No breakouts"
+     ]
+    },
+    {
+     "rank": 19,
+     "delta": -1,
+     "isNew": false,
+     "id": 1995168,
+     "name": "인테카 수딩 크림",
+     "brand": "메이크프렘",
+     "brandEn": "make p:rem",
+     "brandOfficial": true,
+     "size": "80ml",
+     "priceKrw": 32000,
+     "rating": 4.62,
+     "reviews": 7095,
+     "url": "https://www.hwahae.co.kr/goods/76353",
+     "topics": [
+      "Soothing",
+      "Clears breakouts",
+      "Lightweight"
      ]
     },
     {
@@ -2041,7 +2041,7 @@
      "size": "80ml",
      "priceKrw": 15000,
      "rating": 4.63,
-     "reviews": 52011,
+     "reviews": 52014,
      "url": "https://www.hwahae.co.kr/goods/78537",
      "topics": [
       "Has granules",
@@ -2061,7 +2061,7 @@
      "size": "120 ml",
      "priceKrw": 16000,
      "rating": 4.58,
-     "reviews": 7309,
+     "reviews": 7313,
      "url": "https://www.hwahae.co.kr/goods/68165",
      "topics": [
       "Slippery",
@@ -2101,7 +2101,7 @@
      "size": "200ml",
      "priceKrw": 24000,
      "rating": 4.67,
-     "reviews": 9571,
+     "reviews": 9572,
      "url": "https://www.hwahae.co.kr/goods/78129",
      "topics": [
       "No breakouts",
@@ -2121,7 +2121,7 @@
      "size": "150 ml / 5.07 fl. oz.",
      "priceKrw": 15000,
      "rating": 4.72,
-     "reviews": 15935,
+     "reviews": 15936,
      "url": "https://www.hwahae.co.kr/goods/80000",
      "topics": [
       "Hydrating",
@@ -2141,7 +2141,7 @@
      "size": "500ml",
      "priceKrw": 13900,
      "rating": 4.7,
-     "reviews": 11735,
+     "reviews": 11734,
      "url": "https://www.hwahae.co.kr/goods/78844",
      "topics": [
       "Non-irritating",
@@ -2164,8 +2164,8 @@
      "url": "https://www.hwahae.co.kr/goods/32352",
      "topics": [
       "Lightweight",
-      "No breakouts",
-      "Fresh / light"
+      "Fresh / light",
+      "No breakouts"
      ]
     },
     {
@@ -2230,24 +2230,6 @@
      "rank": 11,
      "delta": 1,
      "isNew": false,
-     "id": 1839025,
-     "name": "그란떼 데일리 클렌징 오일",
-     "brand": "유리피부",
-     "brandEn": "Yuripibu",
-     "brandOfficial": false,
-     "size": "300ml",
-     "priceKrw": 34000,
-     "rating": 4.54,
-     "reviews": 17947,
-     "url": "https://www.hwahae.co.kr/goods/49050",
-     "topics": [
-      "No breakouts"
-     ]
-    },
-    {
-     "rank": 12,
-     "delta": -1,
-     "isNew": false,
      "id": 2208295,
      "name": "페이셜 폼 워시",
      "brand": "아토팜",
@@ -2264,8 +2246,26 @@
      ]
     },
     {
+     "rank": 12,
+     "delta": -1,
+     "isNew": false,
+     "id": 1839025,
+     "name": "그란떼 데일리 클렌징 오일",
+     "brand": "유리피부",
+     "brandEn": "Yuripibu",
+     "brandOfficial": false,
+     "size": "300ml",
+     "priceKrw": 34000,
+     "rating": 4.54,
+     "reviews": 17947,
+     "url": "https://www.hwahae.co.kr/goods/49050",
+     "topics": [
+      "No breakouts"
+     ]
+    },
+    {
      "rank": 13,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2079264,
      "name": "어린 새싹 딥 클렌징 폼",
@@ -2275,7 +2275,7 @@
      "size": "150ml",
      "priceKrw": 16000,
      "rating": 4.63,
-     "reviews": 7997,
+     "reviews": 7998,
      "url": "https://www.hwahae.co.kr/goods/61962",
      "topics": [
       "Removes impurities"
@@ -2283,7 +2283,7 @@
     },
     {
      "rank": 14,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 1901205,
      "name": "하이 아미노 올 클렌징 밀크",
@@ -2303,7 +2303,7 @@
     },
     {
      "rank": 15,
-     "delta": 8,
+     "delta": 0,
      "isNew": false,
      "id": 2208585,
      "name": "말차 디퍼핑 클렌징 밀크",
@@ -2333,7 +2333,7 @@
      "size": "150mL(5.07fl.oz.)",
      "priceKrw": 22000,
      "rating": 4.68,
-     "reviews": 6408,
+     "reviews": 6409,
      "url": "https://www.hwahae.co.kr/goods/58874",
      "topics": [
       "Has granules",
@@ -2342,7 +2342,7 @@
     },
     {
      "rank": 17,
-     "delta": -2,
+     "delta": 0,
      "isNew": false,
      "id": 2008976,
      "name": "퓨어 소이빈 클렌징 오일",
@@ -2360,7 +2360,7 @@
     },
     {
      "rank": 18,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2119993,
      "name": "리얼 딥 클렌징오일",
@@ -2379,7 +2379,7 @@
     },
     {
      "rank": 19,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 1894554,
      "name": "닥터트럽 클렌징 밀크",
@@ -2398,7 +2398,7 @@
     },
     {
      "rank": 20,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2081480,
      "name": "어성초 약산성 딥 클렌징 워터",
@@ -2434,7 +2434,7 @@
      "size": "28g",
      "priceKrw": 4000,
      "rating": 4.75,
-     "reviews": 23816,
+     "reviews": 23815,
      "url": "https://www.hwahae.co.kr/goods/66749",
      "topics": [
       "Clears breakouts",
@@ -2454,7 +2454,7 @@
      "size": "24ml*10매",
      "priceKrw": 20000,
      "rating": 4.7,
-     "reviews": 7828,
+     "reviews": 7829,
      "url": "https://www.hwahae.co.kr/goods/79366",
      "topics": [
       "Clears breakouts",
@@ -2474,7 +2474,7 @@
      "size": "27 ml  / 0.91 fl. oz.",
      "priceKrw": 3000,
      "rating": 4.77,
-     "reviews": 18318,
+     "reviews": 18317,
      "url": "https://www.hwahae.co.kr/products/1904876",
      "topics": [
       "Fixes inner dryness",
@@ -2571,7 +2571,7 @@
      "size": "120g",
      "priceKrw": 25000,
      "rating": 4.57,
-     "reviews": 4100,
+     "reviews": 4101,
      "url": "https://www.hwahae.co.kr/goods/70668",
      "topics": [
       "Pore care"
@@ -2579,25 +2579,7 @@
     },
     {
      "rank": 9,
-     "delta": 0,
-     "isNew": false,
-     "id": 1936993,
-     "name": "레시피마스크팩 나이아신아마이드 미백",
-     "brand": "닥터오라클",
-     "brandEn": "Dakteoorakeul",
-     "brandOfficial": false,
-     "size": "25ml / 0.84 fl. oz.*10매",
-     "priceKrw": 30000,
-     "rating": 4.7,
-     "reviews": 2547,
-     "url": "https://www.hwahae.co.kr/goods/56989",
-     "topics": [
-      "Lots of essence"
-     ]
-    },
-    {
-     "rank": 10,
-     "delta": 0,
+     "delta": 1,
      "isNew": false,
      "id": 2058490,
      "name": "올리브 시카 카밍 앰플 마스크",
@@ -2607,12 +2589,30 @@
      "size": "27ml*1매",
      "priceKrw": 2000,
      "rating": 4.73,
-     "reviews": 5823,
+     "reviews": 5821,
      "url": "https://www.hwahae.co.kr/goods/56822",
      "topics": [
       "Lots of essence",
       "Soothing",
       "Moisturizing"
+     ]
+    },
+    {
+     "rank": 10,
+     "delta": -1,
+     "isNew": false,
+     "id": 1936993,
+     "name": "레시피마스크팩 나이아신아마이드 미백",
+     "brand": "닥터오라클",
+     "brandEn": "Dakteoorakeul",
+     "brandOfficial": false,
+     "size": "25ml / 0.84 fl. oz.*10매",
+     "priceKrw": 30000,
+     "rating": 4.7,
+     "reviews": 2549,
+     "url": "https://www.hwahae.co.kr/goods/56989",
+     "topics": [
+      "Lots of essence"
      ]
     },
     {
@@ -2637,27 +2637,7 @@
     },
     {
      "rank": 12,
-     "delta": 2,
-     "isNew": false,
-     "id": 2104116,
-     "name": "다시마 콜라겐 퍼밍 마스크",
-     "brand": "션리",
-     "brandEn": "Syeonri",
-     "brandOfficial": false,
-     "size": "23 mL",
-     "priceKrw": 4000,
-     "rating": 4.59,
-     "reviews": 1842,
-     "url": "https://www.hwahae.co.kr/goods/74383",
-     "topics": [
-      "Bouncy / chewy texture",
-      "Slippery",
-      "Moisturizing"
-     ]
-    },
-    {
-     "rank": 13,
-     "delta": -1,
+     "delta": 1,
      "isNew": false,
      "id": 2090492,
      "name": "아쿠아 오아시스 판테알란 카밍패드",
@@ -2675,7 +2655,7 @@
      ]
     },
     {
-     "rank": 14,
+     "rank": 13,
      "delta": 1,
      "isNew": false,
      "id": 2131960,
@@ -2695,8 +2675,28 @@
      ]
     },
     {
-     "rank": 15,
+     "rank": 14,
      "delta": -2,
+     "isNew": false,
+     "id": 2104116,
+     "name": "다시마 콜라겐 퍼밍 마스크",
+     "brand": "션리",
+     "brandEn": "Syeonri",
+     "brandOfficial": false,
+     "size": "23 mL",
+     "priceKrw": 4000,
+     "rating": 4.59,
+     "reviews": 1842,
+     "url": "https://www.hwahae.co.kr/goods/74383",
+     "topics": [
+      "Bouncy / chewy texture",
+      "Slippery",
+      "Moisturizing"
+     ]
+    },
+    {
+     "rank": 15,
+     "delta": 0,
      "isNew": false,
      "id": 1848416,
      "name": "마스크팩 [어성초]",
@@ -2772,7 +2772,26 @@
     },
     {
      "rank": 19,
-     "delta": 0,
+     "delta": 2,
+     "isNew": false,
+     "id": 2140507,
+     "name": "녹두 모공 클리어링 필터 패드",
+     "brand": "비플레인",
+     "brandEn": "beplain",
+     "brandOfficial": true,
+     "size": "70매/180ml",
+     "priceKrw": 24000,
+     "rating": 4.6,
+     "reviews": 1086,
+     "url": "https://www.hwahae.co.kr/products/2140507",
+     "topics": [
+      "Pore care",
+      "Exfoliates well"
+     ]
+    },
+    {
+     "rank": 20,
+     "delta": -1,
      "isNew": false,
      "id": 1944734,
      "name": "모델링마스크 컵팩 [진정약초]",
@@ -2787,26 +2806,6 @@
      "topics": [
       "Soothing",
       "Clears breakouts"
-     ]
-    },
-    {
-     "rank": 20,
-     "delta": 2,
-     "isNew": false,
-     "id": 1949293,
-     "name": "AC 딥 진정 모공 패드",
-     "brand": "듀이트리",
-     "brandEn": "Dewytree",
-     "brandOfficial": true,
-     "size": "60매입 / 180g / 6.34 oz.",
-     "priceKrw": 24000,
-     "rating": 4.53,
-     "reviews": 2416,
-     "url": "https://www.hwahae.co.kr/goods/73143",
-     "topics": [
-      "Clears breakouts",
-      "Soothing",
-      "Lots of essence"
      ]
     }
    ]
@@ -2829,7 +2828,7 @@
      "size": "50ml",
      "priceKrw": 25000,
      "rating": 4.6,
-     "reviews": 30570,
+     "reviews": 30569,
      "url": "https://www.hwahae.co.kr/goods/42771",
      "topics": [
       "Fresh / light",
@@ -2887,7 +2886,7 @@
      "size": "40ml",
      "priceKrw": 20000,
      "rating": 4.72,
-     "reviews": 5148,
+     "reviews": 5149,
      "url": "https://www.hwahae.co.kr/goods/80112",
      "topics": [
       "Non-irritating",
@@ -2906,7 +2905,7 @@
      "size": "60 ml / 2.02 fl. oz.",
      "priceKrw": 25000,
      "rating": 4.56,
-     "reviews": 9710,
+     "reviews": 9711,
      "url": "https://www.hwahae.co.kr/goods/56376",
      "topics": [
       "Non-irritating",
@@ -2973,7 +2972,26 @@
     },
     {
      "rank": 9,
-     "delta": 0,
+     "delta": 1,
+     "isNew": false,
+     "id": 1997242,
+     "name": "자작나무 무기자차 선크림 [SPF50+/PA++++]",
+     "brand": "라운드랩",
+     "brandEn": "Round Lab",
+     "brandOfficial": true,
+     "size": "50ml",
+     "priceKrw": 25000,
+     "rating": 4.53,
+     "reviews": 3765,
+     "url": "https://www.hwahae.co.kr/goods/75405",
+     "topics": [
+      "Non-irritating",
+      "No breakouts"
+     ]
+    },
+    {
+     "rank": 10,
+     "delta": -1,
      "isNew": false,
      "id": 2207668,
      "name": "선크림 [SPF50+/PA++++]",
@@ -2987,25 +3005,6 @@
      "url": "https://www.hwahae.co.kr/products/2207668",
      "topics": [
       "Breathable"
-     ]
-    },
-    {
-     "rank": 10,
-     "delta": 0,
-     "isNew": false,
-     "id": 1997242,
-     "name": "자작나무 무기자차 선크림 [SPF50+/PA++++]",
-     "brand": "라운드랩",
-     "brandEn": "Round Lab",
-     "brandOfficial": true,
-     "size": "50ml",
-     "priceKrw": 25000,
-     "rating": 4.53,
-     "reviews": 3764,
-     "url": "https://www.hwahae.co.kr/goods/75405",
-     "topics": [
-      "Non-irritating",
-      "No breakouts"
      ]
     },
     {
@@ -3047,7 +3046,23 @@
     },
     {
      "rank": 13,
-     "delta": 0,
+     "delta": 1,
+     "isNew": false,
+     "id": 2093721,
+     "name": "바이옴 레미디 톤업 선크림 [SPF50+/PA++++] [보라]",
+     "brand": "유이크",
+     "brandEn": "Yuikeu",
+     "brandOfficial": false,
+     "size": "50 mL / 1.69 fl. oz.",
+     "priceKrw": 27000,
+     "rating": 4.52,
+     "reviews": 879,
+     "url": "https://www.hwahae.co.kr/goods/75109",
+     "topics": []
+    },
+    {
+     "rank": 14,
+     "delta": -1,
      "isNew": false,
      "id": 2203432,
      "name": "세라마이드 아토 선로션 [SPF50+/PA++++]",
@@ -3066,22 +3081,6 @@
      ]
     },
     {
-     "rank": 14,
-     "delta": 0,
-     "isNew": false,
-     "id": 2093721,
-     "name": "바이옴 레미디 톤업 선크림 [SPF50+/PA++++] [보라]",
-     "brand": "유이크",
-     "brandEn": "Yuikeu",
-     "brandOfficial": false,
-     "size": "50 mL / 1.69 fl. oz.",
-     "priceKrw": 27000,
-     "rating": 4.52,
-     "reviews": 878,
-     "url": "https://www.hwahae.co.kr/goods/75109",
-     "topics": []
-    },
-    {
      "rank": 15,
      "delta": 0,
      "isNew": false,
@@ -3093,7 +3092,7 @@
      "size": "60 ml",
      "priceKrw": 22000,
      "rating": 4.57,
-     "reviews": 842,
+     "reviews": 843,
      "url": "https://www.hwahae.co.kr/goods/68467",
      "topics": [
       "Non-irritating"
@@ -3101,7 +3100,7 @@
     },
     {
      "rank": 16,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 1936117,
      "name": "선뮤즈 모이스처 선크림 [SPF50+/PA++++]",
@@ -3111,7 +3110,7 @@
      "size": "50ml",
      "priceKrw": 26000,
      "rating": 4.64,
-     "reviews": 7227,
+     "reviews": 7228,
      "url": "https://www.hwahae.co.kr/goods/78939",
      "topics": [
       "Non-irritating",
@@ -3120,7 +3119,7 @@
     },
     {
      "rank": 17,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2135055,
      "name": "수분초 히알루론 선세럼 워터리 튜브 [SPF50+/PA++++]",
@@ -3159,26 +3158,7 @@
     },
     {
      "rank": 19,
-     "delta": 0,
-     "isNew": false,
-     "id": 2192243,
-     "name": "이지워시 선스크린 [SPF50+/PA++++]",
-     "brand": "아토팜",
-     "brandEn": "Atopalm",
-     "brandOfficial": true,
-     "size": "60ml",
-     "priceKrw": 24000,
-     "rating": 4.77,
-     "reviews": 226,
-     "url": "https://www.hwahae.co.kr/goods/76776",
-     "topics": [
-      "Comforting",
-      "Spreads well"
-     ]
-    },
-    {
-     "rank": 20,
-     "delta": 0,
+     "delta": 1,
      "isNew": false,
      "id": 2042504,
      "name": "맑은쌀선크림 [SPF50+/PA++++]",
@@ -3193,6 +3173,25 @@
      "topics": [
       "Absorbs well",
       "Hydrating"
+     ]
+    },
+    {
+     "rank": 20,
+     "delta": -1,
+     "isNew": false,
+     "id": 2192243,
+     "name": "이지워시 선스크린 [SPF50+/PA++++]",
+     "brand": "아토팜",
+     "brandEn": "Atopalm",
+     "brandOfficial": true,
+     "size": "60ml",
+     "priceKrw": 24000,
+     "rating": 4.77,
+     "reviews": 226,
+     "url": "https://www.hwahae.co.kr/goods/76776",
+     "topics": [
+      "Comforting",
+      "Spreads well"
      ]
     }
    ]
@@ -3262,7 +3261,7 @@
     },
     {
      "rank": 4,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2131638,
      "name": "블랙 쿠션 파운데이션 [SPF34/PA++] [21N1 바닐라]",
@@ -3280,7 +3279,7 @@
     },
     {
      "rank": 5,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2115804,
      "name": "올리고 히알루론산 헬씨 크림 쿠션 [SPF50+/PA++++] [01 아이보리]",
@@ -3338,7 +3337,7 @@
     },
     {
      "rank": 8,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2138294,
      "name": "스킨 레이어 핏 쿠션 [SPF30/PA++] [22 아이보리]",
@@ -3356,7 +3355,7 @@
     },
     {
      "rank": 9,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2092228,
      "name": "블랙 쿠션 파운데이션 [SPF34/PA++] [17N1 아이보리]",
@@ -3396,24 +3395,6 @@
      "rank": 11,
      "delta": 1,
      "isNew": false,
-     "id": 2160725,
-     "name": "킬커버 파운웨어 쿠션 [SPF40/PA++] [19C 라이트]",
-     "brand": "클리오",
-     "brandEn": "CLIO",
-     "brandOfficial": true,
-     "size": "15g*2",
-     "priceKrw": 36000,
-     "rating": 4.17,
-     "reviews": 100,
-     "url": "https://www.hwahae.co.kr/goods/73678",
-     "topics": [
-      "No darkening"
-     ]
-    },
-    {
-     "rank": 12,
-     "delta": -1,
-     "isNew": false,
      "id": 2115807,
      "name": "스킨톤 픽싱 커버 쿠션 [SPF40/PA++] [00 포슬린]",
      "brand": "토니모리",
@@ -3426,6 +3407,24 @@
      "url": "https://www.hwahae.co.kr/goods/71951",
      "topics": [
       "Long-lasting"
+     ]
+    },
+    {
+     "rank": 12,
+     "delta": -1,
+     "isNew": false,
+     "id": 2160725,
+     "name": "킬커버 파운웨어 쿠션 [SPF40/PA++] [19C 라이트]",
+     "brand": "클리오",
+     "brandEn": "CLIO",
+     "brandOfficial": true,
+     "size": "15g*2",
+     "priceKrw": 36000,
+     "rating": 4.17,
+     "reviews": 100,
+     "url": "https://www.hwahae.co.kr/goods/73678",
+     "topics": [
+      "No darkening"
      ]
     },
     {
@@ -3448,40 +3447,6 @@
     },
     {
      "rank": 14,
-     "delta": 1,
-     "isNew": false,
-     "id": 2146003,
-     "name": "커버 마스터 핑크 쿠션 [SPF40/PA++] [21 퓨어 아이보리]",
-     "brand": "힌스",
-     "brandEn": "Hinseu",
-     "brandOfficial": false,
-     "size": "11g",
-     "priceKrw": 34000,
-     "rating": 4.23,
-     "reviews": 302,
-     "url": "https://www.hwahae.co.kr/products/2146003",
-     "topics": []
-    },
-    {
-     "rank": 15,
-     "delta": 1,
-     "isNew": false,
-     "id": 1984809,
-     "name": "노세범 파우더 쿠션 [SPF35/PA++] [13C 포슬린]",
-     "brand": "이니스프리",
-     "brandEn": "Innisfree",
-     "brandOfficial": true,
-     "size": "14g*1개",
-     "priceKrw": 26000,
-     "rating": 4.39,
-     "reviews": 64,
-     "url": "https://www.hwahae.co.kr/products/1984809",
-     "topics": [
-      "Oil-free feel"
-     ]
-    },
-    {
-     "rank": 16,
      "delta": 2,
      "isNew": false,
      "id": 2096278,
@@ -3498,6 +3463,40 @@
       "Non-irritating",
       "No breakouts",
       "Hydrating"
+     ]
+    },
+    {
+     "rank": 15,
+     "delta": -1,
+     "isNew": false,
+     "id": 2146003,
+     "name": "커버 마스터 핑크 쿠션 [SPF40/PA++] [21 퓨어 아이보리]",
+     "brand": "힌스",
+     "brandEn": "Hinseu",
+     "brandOfficial": false,
+     "size": "11g",
+     "priceKrw": 34000,
+     "rating": 4.23,
+     "reviews": 302,
+     "url": "https://www.hwahae.co.kr/products/2146003",
+     "topics": []
+    },
+    {
+     "rank": 16,
+     "delta": -1,
+     "isNew": false,
+     "id": 1984809,
+     "name": "노세범 파우더 쿠션 [SPF35/PA++] [13C 포슬린]",
+     "brand": "이니스프리",
+     "brandEn": "Innisfree",
+     "brandOfficial": true,
+     "size": "14g*1개",
+     "priceKrw": 26000,
+     "rating": 4.39,
+     "reviews": 64,
+     "url": "https://www.hwahae.co.kr/products/1984809",
+     "topics": [
+      "Oil-free feel"
      ]
     },
     {
@@ -3523,6 +3522,22 @@
      "rank": 18,
      "delta": 1,
      "isNew": false,
+     "id": 2097945,
+     "name": "스튜디오 픽스 롱웨어 쿠션 파운데이션 [SPF50/PA+++] [N11]",
+     "brand": "맥",
+     "brandEn": "Maek",
+     "brandOfficial": false,
+     "size": "13g*1개",
+     "priceKrw": 73000,
+     "rating": 4.5,
+     "reviews": 16,
+     "url": "https://www.hwahae.co.kr/products/2097945",
+     "topics": []
+    },
+    {
+     "rank": 19,
+     "delta": -1,
+     "isNew": false,
      "id": 1937475,
      "name": "에센셜 스킨 누더 쿠션 [SPF50+/PA+++] [페어]",
      "brand": "정샘물뷰티",
@@ -3538,24 +3553,8 @@
      ]
     },
     {
-     "rank": 19,
-     "delta": 1,
-     "isNew": false,
-     "id": 2097945,
-     "name": "스튜디오 픽스 롱웨어 쿠션 파운데이션 [SPF50/PA+++] [N11]",
-     "brand": "맥",
-     "brandEn": "Maek",
-     "brandOfficial": false,
-     "size": "13g*1개",
-     "priceKrw": 73000,
-     "rating": 4.5,
-     "reviews": 16,
-     "url": "https://www.hwahae.co.kr/products/2097945",
-     "topics": []
-    },
-    {
      "rank": 20,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2144415,
      "name": "하이퍼 핏 필터 쿠션 [SPF50+/PA++++] [01 바닐라]",
@@ -3657,7 +3656,7 @@
     },
     {
      "rank": 5,
-     "delta": 2,
+     "delta": 0,
      "isNew": false,
      "id": 1984180,
      "name": "립 슬리핑 마스크 EX [베리]",
@@ -3683,7 +3682,7 @@
      "size": "3.5g",
      "priceKrw": 10000,
      "rating": 4.63,
-     "reviews": 622,
+     "reviews": 623,
      "url": "https://www.hwahae.co.kr/goods/57825",
      "topics": [
       "Spreads well",
@@ -3693,7 +3692,7 @@
     },
     {
      "rank": 7,
-     "delta": -2,
+     "delta": 0,
      "isNew": false,
      "id": 2194994,
      "name": "쥬베 립 세럼 [01 쥬 로즈]",
@@ -3730,6 +3729,25 @@
      "rank": 9,
      "delta": 1,
      "isNew": false,
+     "id": 2075264,
+     "name": "진저슈가 오버나이트 립 마스크",
+     "brand": "에뛰드",
+     "brandEn": "Etude",
+     "brandOfficial": true,
+     "size": "23g",
+     "priceKrw": 11000,
+     "rating": 4.46,
+     "reviews": 1398,
+     "url": "https://www.hwahae.co.kr/goods/79772",
+     "topics": [
+      "Moisturizing",
+      "Hydrating"
+     ]
+    },
+    {
+     "rank": 10,
+     "delta": -1,
+     "isNew": false,
      "id": 2100260,
      "name": "판테놀 립세라",
      "brand": "아토팜",
@@ -3747,27 +3765,8 @@
      ]
     },
     {
-     "rank": 10,
-     "delta": -1,
-     "isNew": false,
-     "id": 2075264,
-     "name": "진저슈가 오버나이트 립 마스크",
-     "brand": "에뛰드",
-     "brandEn": "Etude",
-     "brandOfficial": true,
-     "size": "23g",
-     "priceKrw": 11000,
-     "rating": 4.46,
-     "reviews": 1398,
-     "url": "https://www.hwahae.co.kr/goods/79772",
-     "topics": [
-      "Moisturizing",
-      "Hydrating"
-     ]
-    },
-    {
      "rank": 11,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2160461,
      "name": "셀메이징 저분자 콜라겐 볼륨 립 에센스",
@@ -3787,7 +3786,25 @@
     },
     {
      "rank": 12,
-     "delta": 3,
+     "delta": 1,
+     "isNew": false,
+     "id": 2117708,
+     "name": "립 트리트먼트 로즈립밤 [베리로즈]",
+     "brand": "아이소이",
+     "brandEn": "isoi",
+     "brandOfficial": true,
+     "size": "5g",
+     "priceKrw": 19800,
+     "rating": 4.61,
+     "reviews": 77,
+     "url": "https://www.hwahae.co.kr/goods/80716",
+     "topics": [
+      "Hydrating"
+     ]
+    },
+    {
+     "rank": 13,
+     "delta": -1,
      "isNew": false,
      "id": 2121361,
      "name": "밀크 세라마이드 립 에센스",
@@ -3806,41 +3823,7 @@
      ]
     },
     {
-     "rank": 13,
-     "delta": 0,
-     "isNew": false,
-     "id": 2117708,
-     "name": "립 트리트먼트 로즈립밤 [베리로즈]",
-     "brand": "아이소이",
-     "brandEn": "isoi",
-     "brandOfficial": true,
-     "size": "5g",
-     "priceKrw": 19800,
-     "rating": 4.61,
-     "reviews": 77,
-     "url": "https://www.hwahae.co.kr/goods/80716",
-     "topics": [
-      "Hydrating"
-     ]
-    },
-    {
      "rank": 14,
-     "delta": 0,
-     "isNew": false,
-     "id": 1979445,
-     "name": "립 트리트먼트 밤 [퓨어레드]",
-     "brand": "아이소이",
-     "brandEn": "isoi",
-     "brandOfficial": true,
-     "size": "5g",
-     "priceKrw": 19800,
-     "rating": 4.34,
-     "reviews": 4149,
-     "url": "https://www.hwahae.co.kr/goods/79419",
-     "topics": []
-    },
-    {
-     "rank": 15,
      "delta": 1,
      "isNew": false,
      "id": 2024986,
@@ -3856,8 +3839,24 @@
      "topics": []
     },
     {
+     "rank": 15,
+     "delta": -1,
+     "isNew": false,
+     "id": 1979445,
+     "name": "립 트리트먼트 밤 [퓨어레드]",
+     "brand": "아이소이",
+     "brandEn": "isoi",
+     "brandOfficial": true,
+     "size": "5g",
+     "priceKrw": 19800,
+     "rating": 4.34,
+     "reviews": 4149,
+     "url": "https://www.hwahae.co.kr/goods/79419",
+     "topics": []
+    },
+    {
      "rank": 16,
-     "delta": -5,
+     "delta": 0,
      "isNew": false,
      "id": 2199919,
      "name": "아쿠아 스쿠알란 립밤",
@@ -3916,39 +3915,38 @@
     },
     {
      "rank": 19,
-     "delta": 0,
+     "delta": 2,
      "isNew": false,
-     "id": 2077408,
-     "name": "바이옴 베리어 모이스처 멜팅 립밤 [로지]",
-     "brand": "유이크",
-     "brandEn": "Yuikeu",
+     "id": 2048814,
+     "name": "비타 글레이즈드 립 마스크",
+     "brand": "토코보",
+     "brandEn": "Tokobo",
      "brandOfficial": false,
-     "size": "3.2g",
-     "priceKrw": 15000,
-     "rating": 4.65,
-     "reviews": 572,
-     "url": "https://www.hwahae.co.kr/goods/67125",
+     "size": "20mL",
+     "priceKrw": 20000,
+     "rating": 4.62,
+     "reviews": 799,
+     "url": "https://www.hwahae.co.kr/products/2048814",
      "topics": [
-      "Moisturizing",
-      "Spreads well"
+      "Moisturizing"
      ]
     },
     {
      "rank": 20,
      "delta": 2,
      "isNew": false,
-     "id": 2093258,
-     "name": "로 글로우 젤 틴트 [02 로 로즈]",
-     "brand": "힌스",
-     "brandEn": "Hinseu",
-     "brandOfficial": false,
-     "size": "4ml",
-     "priceKrw": 17000,
-     "rating": 4.52,
-     "reviews": 176,
-     "url": "https://www.hwahae.co.kr/products/2093258",
+     "id": 2117711,
+     "name": "립 트리트먼트 로즈립밤 [로지코랄]",
+     "brand": "아이소이",
+     "brandEn": "isoi",
+     "brandOfficial": true,
+     "size": "5g",
+     "priceKrw": 19800,
+     "rating": 4.48,
+     "reviews": 132,
+     "url": "https://www.hwahae.co.kr/goods/79414",
      "topics": [
-      "Hydrating"
+      "Spreads well"
      ]
     }
    ]
@@ -3991,7 +3989,7 @@
      "size": "80ml",
      "priceKrw": 33000,
      "rating": 4.68,
-     "reviews": 19793,
+     "reviews": 19795,
      "url": "https://www.hwahae.co.kr/goods/70740",
      "topics": [
       "Strengthens skin barrier",
@@ -4031,7 +4029,7 @@
      "size": "30 mL / 1.01 fl.oz.",
      "priceKrw": 39000,
      "rating": 4.61,
-     "reviews": 13201,
+     "reviews": 13202,
      "url": "https://www.hwahae.co.kr/goods/69360",
      "topics": [
       "Glowy",
@@ -4041,7 +4039,7 @@
     },
     {
      "rank": 5,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2007562,
      "name": "페이스 앤 바디 로션 포 베이비",
@@ -4051,7 +4049,7 @@
      "size": "347ml",
      "priceKrw": 45000,
      "rating": 4.8,
-     "reviews": 1448,
+     "reviews": 1454,
      "url": "https://www.hwahae.co.kr/products/2007562",
      "topics": [
       "Comforting",
@@ -4061,7 +4059,7 @@
     },
     {
      "rank": 6,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 1950255,
      "name": "아쿠아 오아시스 토너",
@@ -4071,7 +4069,7 @@
      "size": "210ml",
      "priceKrw": 20000,
      "rating": 4.75,
-     "reviews": 30239,
+     "reviews": 30241,
      "url": "https://www.hwahae.co.kr/goods/26143",
      "topics": [
       "Spreads well",
@@ -4091,7 +4089,7 @@
      "size": "60ml",
      "priceKrw": 28000,
      "rating": 4.59,
-     "reviews": 44641,
+     "reviews": 44643,
      "url": "https://www.hwahae.co.kr/goods/45194",
      "topics": [
       "Glowy",
@@ -4111,7 +4109,7 @@
      "size": "100ml",
      "priceKrw": 30000,
      "rating": 4.65,
-     "reviews": 34976,
+     "reviews": 34981,
      "url": "https://www.hwahae.co.kr/goods/74253",
      "topics": [
       "Fixes inner dryness",
@@ -4151,7 +4149,7 @@
      "size": "60mL / 2.02 fl. oz.",
      "priceKrw": 32000,
      "rating": 4.65,
-     "reviews": 5726,
+     "reviews": 5728,
      "url": "https://www.hwahae.co.kr/goods/70767",
      "topics": [
       "Glowy",
@@ -4183,26 +4181,6 @@
      "rank": 12,
      "delta": 1,
      "isNew": false,
-     "id": 1939812,
-     "name": "다이브인 저분자 히알루론산 수딩 크림",
-     "brand": "토리든",
-     "brandEn": "Torriden",
-     "brandOfficial": true,
-     "size": "100 ml / 3.38 fl. oz.",
-     "priceKrw": 24000,
-     "rating": 4.68,
-     "reviews": 28023,
-     "url": "https://www.hwahae.co.kr/goods/69344",
-     "topics": [
-      "Fresh / light",
-      "Lightweight",
-      "Oil-free feel"
-     ]
-    },
-    {
-     "rank": 13,
-     "delta": -1,
-     "isNew": false,
      "id": 1779219,
      "name": "1025 독도 토너",
      "brand": "라운드랩",
@@ -4211,12 +4189,32 @@
      "size": "200ml",
      "priceKrw": 15000,
      "rating": 4.43,
-     "reviews": 95604,
+     "reviews": 95605,
      "url": "https://www.hwahae.co.kr/goods/48436",
      "topics": [
       "Exfoliates well",
       "No stinging",
       "Improves texture"
+     ]
+    },
+    {
+     "rank": 13,
+     "delta": -1,
+     "isNew": false,
+     "id": 1939812,
+     "name": "다이브인 저분자 히알루론산 수딩 크림",
+     "brand": "토리든",
+     "brandEn": "Torriden",
+     "brandOfficial": true,
+     "size": "100 ml / 3.38 fl. oz.",
+     "priceKrw": 24000,
+     "rating": 4.68,
+     "reviews": 28027,
+     "url": "https://www.hwahae.co.kr/goods/69344",
+     "topics": [
+      "Fresh / light",
+      "Lightweight",
+      "Oil-free feel"
      ]
     },
     {
@@ -4231,7 +4229,7 @@
      "size": "50 ml / 1.69 fl. oz.",
      "priceKrw": 22000,
      "rating": 4.73,
-     "reviews": 88023,
+     "reviews": 88036,
      "url": "https://www.hwahae.co.kr/goods/79352",
      "topics": [
       "Hydrating",
@@ -4251,7 +4249,7 @@
      "size": "50ml",
      "priceKrw": 21000,
      "rating": 4.71,
-     "reviews": 12312,
+     "reviews": 12314,
      "url": "https://www.hwahae.co.kr/goods/45153",
      "topics": [
       "Bouncy / chewy texture",
@@ -4261,7 +4259,27 @@
     },
     {
      "rank": 16,
-     "delta": 0,
+     "delta": 1,
+     "isNew": false,
+     "id": 2195805,
+     "name": "레드 블레미쉬 클리어 수딩 크림 EX",
+     "brand": "닥터지",
+     "brandEn": "Dr.G",
+     "brandOfficial": true,
+     "size": "70ml",
+     "priceKrw": 38000,
+     "rating": 4.67,
+     "reviews": 44426,
+     "url": "https://www.hwahae.co.kr/goods/80688",
+     "topics": [
+      "Soothing",
+      "Lightweight",
+      "Non-sticky"
+     ]
+    },
+    {
+     "rank": 17,
+     "delta": -1,
      "isNew": false,
      "id": 1998256,
      "name": "수딩 젤 로션",
@@ -4280,68 +4298,8 @@
      ]
     },
     {
-     "rank": 17,
-     "delta": 8,
-     "isNew": false,
-     "id": 2195805,
-     "name": "레드 블레미쉬 클리어 수딩 크림 EX",
-     "brand": "닥터지",
-     "brandEn": "Dr.G",
-     "brandOfficial": true,
-     "size": "70ml",
-     "priceKrw": 38000,
-     "rating": 4.67,
-     "reviews": 44424,
-     "url": "https://www.hwahae.co.kr/goods/80688",
-     "topics": [
-      "Soothing",
-      "Lightweight",
-      "Non-sticky"
-     ]
-    },
-    {
      "rank": 18,
-     "delta": -1,
-     "isNew": false,
-     "id": 2085358,
-     "name": "아토베리어365 로션",
-     "brand": "에스트라",
-     "brandEn": "Aestura",
-     "brandOfficial": true,
-     "size": "150ml",
-     "priceKrw": 33000,
-     "rating": 4.69,
-     "reviews": 3156,
-     "url": "https://www.hwahae.co.kr/goods/72561",
-     "topics": [
-      "Moisturizing",
-      "Spreads well",
-      "Strengthens skin barrier"
-     ]
-    },
-    {
-     "rank": 19,
-     "delta": -1,
-     "isNew": false,
-     "id": 1984093,
-     "name": "다이브인 저분자 히알루론산 크림",
-     "brand": "토리든",
-     "brandEn": "Torriden",
-     "brandOfficial": true,
-     "size": "80 ml / 2.70 fl. oz.",
-     "priceKrw": 21000,
-     "rating": 4.62,
-     "reviews": 26638,
-     "url": "https://www.hwahae.co.kr/goods/46604",
-     "topics": [
-      "Fresh / light",
-      "Lightweight",
-      "Oil-free feel"
-     ]
-    },
-    {
-     "rank": 20,
-     "delta": -1,
+     "delta": 2,
      "isNew": false,
      "id": 2208708,
      "name": "301 수분 크림",
@@ -4357,6 +4315,46 @@
       "Fixes inner dryness",
       "Spreads well",
       "Moisturizing"
+     ]
+    },
+    {
+     "rank": 19,
+     "delta": 0,
+     "isNew": false,
+     "id": 1984093,
+     "name": "다이브인 저분자 히알루론산 크림",
+     "brand": "토리든",
+     "brandEn": "Torriden",
+     "brandOfficial": true,
+     "size": "80 ml / 2.70 fl. oz.",
+     "priceKrw": 21000,
+     "rating": 4.62,
+     "reviews": 26642,
+     "url": "https://www.hwahae.co.kr/goods/46604",
+     "topics": [
+      "Fresh / light",
+      "Lightweight",
+      "Oil-free feel"
+     ]
+    },
+    {
+     "rank": 20,
+     "delta": -2,
+     "isNew": false,
+     "id": 2085358,
+     "name": "아토베리어365 로션",
+     "brand": "에스트라",
+     "brandEn": "Aestura",
+     "brandOfficial": true,
+     "size": "150ml",
+     "priceKrw": 33000,
+     "rating": 4.69,
+     "reviews": 3157,
+     "url": "https://www.hwahae.co.kr/goods/72561",
+     "topics": [
+      "Moisturizing",
+      "Spreads well",
+      "Strengthens skin barrier"
      ]
     }
    ]
@@ -4379,7 +4377,7 @@
      "size": "210ml",
      "priceKrw": 20000,
      "rating": 4.75,
-     "reviews": 30239,
+     "reviews": 30241,
      "url": "https://www.hwahae.co.kr/goods/26143",
      "topics": [
       "Spreads well",
@@ -4399,7 +4397,7 @@
      "size": "100 ml / 3.38 fl. oz.",
      "priceKrw": 24000,
      "rating": 4.68,
-     "reviews": 28023,
+     "reviews": 28027,
      "url": "https://www.hwahae.co.kr/goods/69344",
      "topics": [
       "Fresh / light",
@@ -4411,26 +4409,6 @@
      "rank": 3,
      "delta": 1,
      "isNew": false,
-     "id": 2153055,
-     "name": "리얼 히알루로닉 블루 100 앰플",
-     "brand": "웰라쥬",
-     "brandEn": "Wellage",
-     "brandOfficial": true,
-     "size": "100ml",
-     "priceKrw": 30000,
-     "rating": 4.65,
-     "reviews": 34976,
-     "url": "https://www.hwahae.co.kr/goods/74253",
-     "topics": [
-      "Fixes inner dryness",
-      "Lightweight",
-      "Non-sticky"
-     ]
-    },
-    {
-     "rank": 4,
-     "delta": 1,
-     "isNew": false,
      "id": 2078467,
      "name": "아토베리어365 크림",
      "brand": "에스트라",
@@ -4439,7 +4417,7 @@
      "size": "80ml",
      "priceKrw": 33000,
      "rating": 4.68,
-     "reviews": 19793,
+     "reviews": 19795,
      "url": "https://www.hwahae.co.kr/goods/70740",
      "topics": [
       "Strengthens skin barrier",
@@ -4448,8 +4426,28 @@
      ]
     },
     {
+     "rank": 4,
+     "delta": -1,
+     "isNew": false,
+     "id": 2153055,
+     "name": "리얼 히알루로닉 블루 100 앰플",
+     "brand": "웰라쥬",
+     "brandEn": "Wellage",
+     "brandOfficial": true,
+     "size": "100ml",
+     "priceKrw": 30000,
+     "rating": 4.65,
+     "reviews": 34981,
+     "url": "https://www.hwahae.co.kr/goods/74253",
+     "topics": [
+      "Fixes inner dryness",
+      "Lightweight",
+      "Non-sticky"
+     ]
+    },
+    {
      "rank": 5,
-     "delta": -2,
+     "delta": 0,
      "isNew": false,
      "id": 2197271,
      "name": "세라마이드 모찌 토너",
@@ -4499,7 +4497,7 @@
      "size": "200ml",
      "priceKrw": 15000,
      "rating": 4.43,
-     "reviews": 95604,
+     "reviews": 95605,
      "url": "https://www.hwahae.co.kr/goods/48436",
      "topics": [
       "Exfoliates well",
@@ -4519,7 +4517,7 @@
      "size": "60ml",
      "priceKrw": 28000,
      "rating": 4.59,
-     "reviews": 44641,
+     "reviews": 44643,
      "url": "https://www.hwahae.co.kr/goods/45194",
      "topics": [
       "Glowy",
@@ -4539,7 +4537,7 @@
      "size": "80 ml / 2.70 fl. oz.",
      "priceKrw": 21000,
      "rating": 4.62,
-     "reviews": 26638,
+     "reviews": 26642,
      "url": "https://www.hwahae.co.kr/goods/46604",
      "topics": [
       "Fresh / light",
@@ -4559,7 +4557,7 @@
      "size": "30 mL / 1.01 fl.oz.",
      "priceKrw": 39000,
      "rating": 4.61,
-     "reviews": 13201,
+     "reviews": 13202,
      "url": "https://www.hwahae.co.kr/goods/69360",
      "topics": [
       "Glowy",
@@ -4569,7 +4567,27 @@
     },
     {
      "rank": 11,
-     "delta": 0,
+     "delta": 1,
+     "isNew": false,
+     "id": 2205251,
+     "name": "다이브인 저분자 히알루론산 세럼",
+     "brand": "토리든",
+     "brandEn": "Torriden",
+     "brandOfficial": true,
+     "size": "50 ml / 1.69 fl. oz.",
+     "priceKrw": 22000,
+     "rating": 4.73,
+     "reviews": 88036,
+     "url": "https://www.hwahae.co.kr/goods/79352",
+     "topics": [
+      "Hydrating",
+      "Spreads well",
+      "Absorbs well"
+     ]
+    },
+    {
+     "rank": 12,
+     "delta": -1,
      "isNew": false,
      "id": 2131293,
      "name": "세라마이드 아토 로션",
@@ -4588,26 +4606,6 @@
      ]
     },
     {
-     "rank": 12,
-     "delta": 0,
-     "isNew": false,
-     "id": 2205251,
-     "name": "다이브인 저분자 히알루론산 세럼",
-     "brand": "토리든",
-     "brandEn": "Torriden",
-     "brandOfficial": true,
-     "size": "50 ml / 1.69 fl. oz.",
-     "priceKrw": 22000,
-     "rating": 4.73,
-     "reviews": 88023,
-     "url": "https://www.hwahae.co.kr/goods/79352",
-     "topics": [
-      "Hydrating",
-      "Spreads well",
-      "Absorbs well"
-     ]
-    },
-    {
      "rank": 13,
      "delta": 0,
      "isNew": false,
@@ -4619,7 +4617,7 @@
      "size": "50ml",
      "priceKrw": 21000,
      "rating": 4.71,
-     "reviews": 12312,
+     "reviews": 12314,
      "url": "https://www.hwahae.co.kr/goods/45153",
      "topics": [
       "Bouncy / chewy texture",
@@ -4629,27 +4627,7 @@
     },
     {
      "rank": 14,
-     "delta": 0,
-     "isNew": false,
-     "id": 2017136,
-     "name": "초저분자 히아루론산 토너",
-     "brand": "이즈앤트리",
-     "brandEn": "Isntree",
-     "brandOfficial": true,
-     "size": "300 ml / 10.14 fl. oz.",
-     "priceKrw": 21000,
-     "rating": 4.7,
-     "reviews": 10013,
-     "url": "https://www.hwahae.co.kr/goods/62479",
-     "topics": [
-      "Fixes inner dryness",
-      "Lightweight",
-      "Non-sticky"
-     ]
-    },
-    {
-     "rank": 15,
-     "delta": 0,
+     "delta": 1,
      "isNew": false,
      "id": 2206999,
      "name": "다이브인 저분자 히알루론산 토너",
@@ -4659,12 +4637,32 @@
      "size": "300 ml / 10.14 fl. oz.",
      "priceKrw": 21000,
      "rating": 4.81,
-     "reviews": 37338,
+     "reviews": 37340,
      "url": "https://www.hwahae.co.kr/goods/79631",
      "topics": [
       "Absorbs well",
       "Non-irritating",
       "Hydrating"
+     ]
+    },
+    {
+     "rank": 15,
+     "delta": -1,
+     "isNew": false,
+     "id": 2017136,
+     "name": "초저분자 히아루론산 토너",
+     "brand": "이즈앤트리",
+     "brandEn": "Isntree",
+     "brandOfficial": true,
+     "size": "300 ml / 10.14 fl. oz.",
+     "priceKrw": 21000,
+     "rating": 4.7,
+     "reviews": 10015,
+     "url": "https://www.hwahae.co.kr/goods/62479",
+     "topics": [
+      "Fixes inner dryness",
+      "Lightweight",
+      "Non-sticky"
      ]
     },
     {
@@ -4699,7 +4697,7 @@
      "size": "60mL / 2.02 fl. oz.",
      "priceKrw": 32000,
      "rating": 4.65,
-     "reviews": 5726,
+     "reviews": 5728,
      "url": "https://www.hwahae.co.kr/goods/70767",
      "topics": [
       "Glowy",
@@ -4709,7 +4707,27 @@
     },
     {
      "rank": 18,
-     "delta": 0,
+     "delta": 3,
+     "isNew": false,
+     "id": 2007562,
+     "name": "페이스 앤 바디 로션 포 베이비",
+     "brand": "클라리케",
+     "brandEn": "Keulrarike",
+     "brandOfficial": false,
+     "size": "347ml",
+     "priceKrw": 45000,
+     "rating": 4.8,
+     "reviews": 1454,
+     "url": "https://www.hwahae.co.kr/products/2007562",
+     "topics": [
+      "Comforting",
+      "Non-sticky",
+      "Absorbs well"
+     ]
+    },
+    {
+     "rank": 19,
+     "delta": -1,
      "isNew": false,
      "id": 1998036,
      "name": "레드 블레미쉬 클리어 수딩 크림",
@@ -4720,7 +4738,7 @@
      "priceKrw": 31000,
      "rating": 4.39,
      "reviews": 43292,
-     "url": "https://www.hwahae.co.kr/goods/75590",
+     "url": "https://www.hwahae.co.kr/goods/75592",
      "topics": [
       "Fresh / light",
       "Soothing",
@@ -4728,8 +4746,8 @@
      ]
     },
     {
-     "rank": 19,
-     "delta": 2,
+     "rank": 20,
+     "delta": -1,
      "isNew": false,
      "id": 2109968,
      "name": "녹두 모공 타이트업 수딩 크림",
@@ -4744,26 +4762,6 @@
      "topics": [
       "Pore care",
       "Lightweight"
-     ]
-    },
-    {
-     "rank": 20,
-     "delta": 0,
-     "isNew": false,
-     "id": 2177164,
-     "name": "리얼 히알루로닉 수딩 크림",
-     "brand": "웰라쥬",
-     "brandEn": "Wellage",
-     "brandOfficial": true,
-     "size": "80ml",
-     "priceKrw": 28000,
-     "rating": 4.64,
-     "reviews": 4022,
-     "url": "https://www.hwahae.co.kr/goods/75134",
-     "topics": [
-      "Fixes inner dryness",
-      "Lightweight",
-      "Fresh / light"
      ]
     }
    ]
@@ -4806,7 +4804,7 @@
      "size": "80ml",
      "priceKrw": 33000,
      "rating": 4.68,
-     "reviews": 19793,
+     "reviews": 19795,
      "url": "https://www.hwahae.co.kr/goods/70740",
      "topics": [
       "Strengthens skin barrier",
@@ -4826,7 +4824,7 @@
      "size": "210ml",
      "priceKrw": 20000,
      "rating": 4.75,
-     "reviews": 30239,
+     "reviews": 30241,
      "url": "https://www.hwahae.co.kr/goods/26143",
      "topics": [
       "Spreads well",
@@ -4836,46 +4834,6 @@
     },
     {
      "rank": 4,
-     "delta": 0,
-     "isNew": false,
-     "id": 2153055,
-     "name": "리얼 히알루로닉 블루 100 앰플",
-     "brand": "웰라쥬",
-     "brandEn": "Wellage",
-     "brandOfficial": true,
-     "size": "100ml",
-     "priceKrw": 30000,
-     "rating": 4.65,
-     "reviews": 34976,
-     "url": "https://www.hwahae.co.kr/goods/74253",
-     "topics": [
-      "Fixes inner dryness",
-      "Lightweight",
-      "Non-sticky"
-     ]
-    },
-    {
-     "rank": 5,
-     "delta": 0,
-     "isNew": false,
-     "id": 2177164,
-     "name": "리얼 히알루로닉 수딩 크림",
-     "brand": "웰라쥬",
-     "brandEn": "Wellage",
-     "brandOfficial": true,
-     "size": "80ml",
-     "priceKrw": 28000,
-     "rating": 4.64,
-     "reviews": 4022,
-     "url": "https://www.hwahae.co.kr/goods/75134",
-     "topics": [
-      "Fixes inner dryness",
-      "Lightweight",
-      "Fresh / light"
-     ]
-    },
-    {
-     "rank": 6,
      "delta": 2,
      "isNew": false,
      "id": 2007562,
@@ -4886,12 +4844,52 @@
      "size": "347ml",
      "priceKrw": 45000,
      "rating": 4.8,
-     "reviews": 1448,
+     "reviews": 1454,
      "url": "https://www.hwahae.co.kr/products/2007562",
      "topics": [
       "Comforting",
       "Non-sticky",
       "Absorbs well"
+     ]
+    },
+    {
+     "rank": 5,
+     "delta": -1,
+     "isNew": false,
+     "id": 2153055,
+     "name": "리얼 히알루로닉 블루 100 앰플",
+     "brand": "웰라쥬",
+     "brandEn": "Wellage",
+     "brandOfficial": true,
+     "size": "100ml",
+     "priceKrw": 30000,
+     "rating": 4.65,
+     "reviews": 34981,
+     "url": "https://www.hwahae.co.kr/goods/74253",
+     "topics": [
+      "Fixes inner dryness",
+      "Lightweight",
+      "Non-sticky"
+     ]
+    },
+    {
+     "rank": 6,
+     "delta": -1,
+     "isNew": false,
+     "id": 2177164,
+     "name": "리얼 히알루로닉 수딩 크림",
+     "brand": "웰라쥬",
+     "brandEn": "Wellage",
+     "brandOfficial": true,
+     "size": "80ml",
+     "priceKrw": 28000,
+     "rating": 4.64,
+     "reviews": 4025,
+     "url": "https://www.hwahae.co.kr/goods/75134",
+     "topics": [
+      "Fixes inner dryness",
+      "Lightweight",
+      "Fresh / light"
      ]
     },
     {
@@ -4906,7 +4904,7 @@
      "size": "60ml",
      "priceKrw": 28000,
      "rating": 4.59,
-     "reviews": 44641,
+     "reviews": 44643,
      "url": "https://www.hwahae.co.kr/goods/45194",
      "topics": [
       "Glowy",
@@ -4916,7 +4914,7 @@
     },
     {
      "rank": 8,
-     "delta": -2,
+     "delta": 0,
      "isNew": false,
      "id": 2197271,
      "name": "세라마이드 모찌 토너",
@@ -4946,7 +4944,7 @@
      "size": "100 ml / 3.38 fl. oz.",
      "priceKrw": 24000,
      "rating": 4.68,
-     "reviews": 28023,
+     "reviews": 28027,
      "url": "https://www.hwahae.co.kr/goods/69344",
      "topics": [
       "Fresh / light",
@@ -4966,7 +4964,7 @@
      "size": "30 mL / 1.01 fl.oz.",
      "priceKrw": 39000,
      "rating": 4.61,
-     "reviews": 13201,
+     "reviews": 13202,
      "url": "https://www.hwahae.co.kr/goods/69360",
      "topics": [
       "Glowy",
@@ -4996,7 +4994,7 @@
     },
     {
      "rank": 12,
-     "delta": 2,
+     "delta": 0,
      "isNew": false,
      "id": 2205251,
      "name": "다이브인 저분자 히알루론산 세럼",
@@ -5006,7 +5004,7 @@
      "size": "50 ml / 1.69 fl. oz.",
      "priceKrw": 22000,
      "rating": 4.73,
-     "reviews": 88023,
+     "reviews": 88036,
      "url": "https://www.hwahae.co.kr/goods/79352",
      "topics": [
       "Hydrating",
@@ -5016,7 +5014,7 @@
     },
     {
      "rank": 13,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 1779219,
      "name": "1025 독도 토너",
@@ -5026,7 +5024,7 @@
      "size": "200ml",
      "priceKrw": 15000,
      "rating": 4.43,
-     "reviews": 95604,
+     "reviews": 95605,
      "url": "https://www.hwahae.co.kr/goods/48436",
      "topics": [
       "Exfoliates well",
@@ -5036,7 +5034,7 @@
     },
     {
      "rank": 14,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2130253,
      "name": "PDRN 히알루론산 100 수분 크림",
@@ -5046,7 +5044,7 @@
      "size": "60mL / 2.02 fl. oz.",
      "priceKrw": 32000,
      "rating": 4.65,
-     "reviews": 5726,
+     "reviews": 5728,
      "url": "https://www.hwahae.co.kr/goods/70767",
      "topics": [
       "Glowy",
@@ -5066,7 +5064,7 @@
      "size": "50ml",
      "priceKrw": 21000,
      "rating": 4.71,
-     "reviews": 12312,
+     "reviews": 12314,
      "url": "https://www.hwahae.co.kr/goods/45153",
      "topics": [
       "Bouncy / chewy texture",
@@ -5086,7 +5084,7 @@
      "size": "80 ml / 2.70 fl. oz.",
      "priceKrw": 21000,
      "rating": 4.62,
-     "reviews": 26638,
+     "reviews": 26642,
      "url": "https://www.hwahae.co.kr/goods/46604",
      "topics": [
       "Fresh / light",
@@ -5096,7 +5094,27 @@
     },
     {
      "rank": 17,
-     "delta": 0,
+     "delta": 1,
+     "isNew": false,
+     "id": 2195805,
+     "name": "레드 블레미쉬 클리어 수딩 크림 EX",
+     "brand": "닥터지",
+     "brandEn": "Dr.G",
+     "brandOfficial": true,
+     "size": "70ml",
+     "priceKrw": 38000,
+     "rating": 4.67,
+     "reviews": 44426,
+     "url": "https://www.hwahae.co.kr/goods/80688",
+     "topics": [
+      "Soothing",
+      "Lightweight",
+      "Non-sticky"
+     ]
+    },
+    {
+     "rank": 18,
+     "delta": -1,
      "isNew": false,
      "id": 1998256,
      "name": "수딩 젤 로션",
@@ -5115,28 +5133,8 @@
      ]
     },
     {
-     "rank": 18,
-     "delta": 5,
-     "isNew": false,
-     "id": 2195805,
-     "name": "레드 블레미쉬 클리어 수딩 크림 EX",
-     "brand": "닥터지",
-     "brandEn": "Dr.G",
-     "brandOfficial": true,
-     "size": "70ml",
-     "priceKrw": 38000,
-     "rating": 4.67,
-     "reviews": 44424,
-     "url": "https://www.hwahae.co.kr/goods/80688",
-     "topics": [
-      "Soothing",
-      "Lightweight",
-      "Non-sticky"
-     ]
-    },
-    {
      "rank": 19,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2208708,
      "name": "301 수분 크림",
@@ -5156,7 +5154,7 @@
     },
     {
      "rank": 20,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 1977273,
      "name": "MLE 로션",
@@ -5233,7 +5231,7 @@
      "size": "80ml",
      "priceKrw": 33000,
      "rating": 4.68,
-     "reviews": 19793,
+     "reviews": 19795,
      "url": "https://www.hwahae.co.kr/goods/70740",
      "topics": [
       "Strengthens skin barrier",
@@ -5243,47 +5241,7 @@
     },
     {
      "rank": 4,
-     "delta": 0,
-     "isNew": false,
-     "id": 1950255,
-     "name": "아쿠아 오아시스 토너",
-     "brand": "에스네이처",
-     "brandEn": "S.NATURE",
-     "brandOfficial": true,
-     "size": "210ml",
-     "priceKrw": 20000,
-     "rating": 4.75,
-     "reviews": 30239,
-     "url": "https://www.hwahae.co.kr/goods/26143",
-     "topics": [
-      "Spreads well",
-      "Exfoliates well",
-      "Non-sticky"
-     ]
-    },
-    {
-     "rank": 5,
-     "delta": 0,
-     "isNew": false,
-     "id": 2153055,
-     "name": "리얼 히알루로닉 블루 100 앰플",
-     "brand": "웰라쥬",
-     "brandEn": "Wellage",
-     "brandOfficial": true,
-     "size": "100ml",
-     "priceKrw": 30000,
-     "rating": 4.65,
-     "reviews": 34976,
-     "url": "https://www.hwahae.co.kr/goods/74253",
-     "topics": [
-      "Fixes inner dryness",
-      "Lightweight",
-      "Non-sticky"
-     ]
-    },
-    {
-     "rank": 6,
-     "delta": 0,
+     "delta": 2,
      "isNew": false,
      "id": 2007562,
      "name": "페이스 앤 바디 로션 포 베이비",
@@ -5293,12 +5251,52 @@
      "size": "347ml",
      "priceKrw": 45000,
      "rating": 4.8,
-     "reviews": 1448,
+     "reviews": 1454,
      "url": "https://www.hwahae.co.kr/products/2007562",
      "topics": [
       "Comforting",
       "Non-sticky",
       "Absorbs well"
+     ]
+    },
+    {
+     "rank": 5,
+     "delta": -1,
+     "isNew": false,
+     "id": 1950255,
+     "name": "아쿠아 오아시스 토너",
+     "brand": "에스네이처",
+     "brandEn": "S.NATURE",
+     "brandOfficial": true,
+     "size": "210ml",
+     "priceKrw": 20000,
+     "rating": 4.75,
+     "reviews": 30241,
+     "url": "https://www.hwahae.co.kr/goods/26143",
+     "topics": [
+      "Spreads well",
+      "Exfoliates well",
+      "Non-sticky"
+     ]
+    },
+    {
+     "rank": 6,
+     "delta": -1,
+     "isNew": false,
+     "id": 2153055,
+     "name": "리얼 히알루로닉 블루 100 앰플",
+     "brand": "웰라쥬",
+     "brandEn": "Wellage",
+     "brandOfficial": true,
+     "size": "100ml",
+     "priceKrw": 30000,
+     "rating": 4.65,
+     "reviews": 34981,
+     "url": "https://www.hwahae.co.kr/goods/74253",
+     "topics": [
+      "Fixes inner dryness",
+      "Lightweight",
+      "Non-sticky"
      ]
     },
     {
@@ -5313,7 +5311,7 @@
      "size": "60ml",
      "priceKrw": 28000,
      "rating": 4.59,
-     "reviews": 44641,
+     "reviews": 44643,
      "url": "https://www.hwahae.co.kr/goods/45194",
      "topics": [
       "Glowy",
@@ -5333,7 +5331,7 @@
      "size": "30 mL / 1.01 fl.oz.",
      "priceKrw": 39000,
      "rating": 4.61,
-     "reviews": 13201,
+     "reviews": 13202,
      "url": "https://www.hwahae.co.kr/goods/69360",
      "topics": [
       "Glowy",
@@ -5353,7 +5351,7 @@
      "size": "80ml",
      "priceKrw": 28000,
      "rating": 4.64,
-     "reviews": 4022,
+     "reviews": 4025,
      "url": "https://www.hwahae.co.kr/goods/75134",
      "topics": [
       "Fixes inner dryness",
@@ -5373,7 +5371,7 @@
      "size": "100 ml / 3.38 fl. oz.",
      "priceKrw": 24000,
      "rating": 4.68,
-     "reviews": 28023,
+     "reviews": 28027,
      "url": "https://www.hwahae.co.kr/goods/69344",
      "topics": [
       "Fresh / light",
@@ -5413,7 +5411,7 @@
      "size": "50 ml / 1.69 fl. oz.",
      "priceKrw": 22000,
      "rating": 4.73,
-     "reviews": 88023,
+     "reviews": 88036,
      "url": "https://www.hwahae.co.kr/goods/79352",
      "topics": [
       "Hydrating",
@@ -5423,27 +5421,7 @@
     },
     {
      "rank": 13,
-     "delta": 0,
-     "isNew": false,
-     "id": 2130253,
-     "name": "PDRN 히알루론산 100 수분 크림",
-     "brand": "아누아",
-     "brandEn": "Anua",
-     "brandOfficial": false,
-     "size": "60mL / 2.02 fl. oz.",
-     "priceKrw": 32000,
-     "rating": 4.65,
-     "reviews": 5726,
-     "url": "https://www.hwahae.co.kr/goods/70767",
-     "topics": [
-      "Glowy",
-      "Absorbs well",
-      "Fixes inner dryness"
-     ]
-    },
-    {
-     "rank": 14,
-     "delta": 5,
+     "delta": 1,
      "isNew": false,
      "id": 2195805,
      "name": "레드 블레미쉬 클리어 수딩 크림 EX",
@@ -5453,7 +5431,7 @@
      "size": "70ml",
      "priceKrw": 38000,
      "rating": 4.67,
-     "reviews": 44424,
+     "reviews": 44426,
      "url": "https://www.hwahae.co.kr/goods/80688",
      "topics": [
       "Soothing",
@@ -5462,28 +5440,28 @@
      ]
     },
     {
-     "rank": 15,
-     "delta": 0,
+     "rank": 14,
+     "delta": -1,
      "isNew": false,
-     "id": 2001721,
-     "name": "아쿠아 스쿠알란 세럼",
-     "brand": "에스네이처",
-     "brandEn": "S.NATURE",
-     "brandOfficial": true,
-     "size": "50ml",
-     "priceKrw": 21000,
-     "rating": 4.71,
-     "reviews": 12312,
-     "url": "https://www.hwahae.co.kr/goods/45153",
+     "id": 2130253,
+     "name": "PDRN 히알루론산 100 수분 크림",
+     "brand": "아누아",
+     "brandEn": "Anua",
+     "brandOfficial": false,
+     "size": "60mL / 2.02 fl. oz.",
+     "priceKrw": 32000,
+     "rating": 4.65,
+     "reviews": 5728,
+     "url": "https://www.hwahae.co.kr/goods/70767",
      "topics": [
-      "Bouncy / chewy texture",
-      "Fixes inner dryness",
-      "Non-irritating"
+      "Glowy",
+      "Absorbs well",
+      "Fixes inner dryness"
      ]
     },
     {
-     "rank": 16,
-     "delta": -2,
+     "rank": 15,
+     "delta": 1,
      "isNew": false,
      "id": 1779219,
      "name": "1025 독도 토너",
@@ -5493,7 +5471,7 @@
      "size": "200ml",
      "priceKrw": 15000,
      "rating": 4.43,
-     "reviews": 95604,
+     "reviews": 95605,
      "url": "https://www.hwahae.co.kr/goods/48436",
      "topics": [
       "Exfoliates well",
@@ -5502,8 +5480,28 @@
      ]
     },
     {
-     "rank": 17,
+     "rank": 16,
      "delta": -1,
+     "isNew": false,
+     "id": 2001721,
+     "name": "아쿠아 스쿠알란 세럼",
+     "brand": "에스네이처",
+     "brandEn": "S.NATURE",
+     "brandOfficial": true,
+     "size": "50ml",
+     "priceKrw": 21000,
+     "rating": 4.71,
+     "reviews": 12314,
+     "url": "https://www.hwahae.co.kr/goods/45153",
+     "topics": [
+      "Bouncy / chewy texture",
+      "Fixes inner dryness",
+      "Non-irritating"
+     ]
+    },
+    {
+     "rank": 17,
+     "delta": 0,
      "isNew": false,
      "id": 1984093,
      "name": "다이브인 저분자 히알루론산 크림",
@@ -5513,7 +5511,7 @@
      "size": "80 ml / 2.70 fl. oz.",
      "priceKrw": 21000,
      "rating": 4.62,
-     "reviews": 26638,
+     "reviews": 26642,
      "url": "https://www.hwahae.co.kr/goods/46604",
      "topics": [
       "Fresh / light",
@@ -5523,7 +5521,7 @@
     },
     {
      "rank": 18,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2208708,
      "name": "301 수분 크림",
@@ -5543,7 +5541,7 @@
     },
     {
      "rank": 19,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 1998256,
      "name": "수딩 젤 로션",
@@ -5590,7 +5588,27 @@
    "rows": [
     {
      "rank": 1,
-     "delta": 0,
+     "delta": 1,
+     "isNew": false,
+     "id": 2078467,
+     "name": "아토베리어365 크림",
+     "brand": "에스트라",
+     "brandEn": "Aestura",
+     "brandOfficial": true,
+     "size": "80ml",
+     "priceKrw": 33000,
+     "rating": 4.68,
+     "reviews": 19795,
+     "url": "https://www.hwahae.co.kr/goods/70740",
+     "topics": [
+      "Strengthens skin barrier",
+      "Has granules",
+      "Fixes inner dryness"
+     ]
+    },
+    {
+     "rank": 2,
+     "delta": -1,
      "isNew": false,
      "id": 2197950,
      "name": "히알루로닉 붐 세럼 워터 드롭",
@@ -5609,26 +5627,6 @@
      ]
     },
     {
-     "rank": 2,
-     "delta": 0,
-     "isNew": false,
-     "id": 2078467,
-     "name": "아토베리어365 크림",
-     "brand": "에스트라",
-     "brandEn": "Aestura",
-     "brandOfficial": true,
-     "size": "80ml",
-     "priceKrw": 33000,
-     "rating": 4.68,
-     "reviews": 19793,
-     "url": "https://www.hwahae.co.kr/goods/70740",
-     "topics": [
-      "Strengthens skin barrier",
-      "Has granules",
-      "Fixes inner dryness"
-     ]
-    },
-    {
      "rank": 3,
      "delta": 0,
      "isNew": false,
@@ -5640,7 +5638,7 @@
      "size": "210ml",
      "priceKrw": 20000,
      "rating": 4.75,
-     "reviews": 30239,
+     "reviews": 30241,
      "url": "https://www.hwahae.co.kr/goods/26143",
      "topics": [
       "Spreads well",
@@ -5660,7 +5658,7 @@
      "size": "100ml",
      "priceKrw": 30000,
      "rating": 4.65,
-     "reviews": 34976,
+     "reviews": 34981,
      "url": "https://www.hwahae.co.kr/goods/74253",
      "topics": [
       "Fixes inner dryness",
@@ -5680,7 +5678,7 @@
      "size": "500ml",
      "priceKrw": 18000,
      "rating": 4.72,
-     "reviews": 19763,
+     "reviews": 19764,
      "url": "https://www.hwahae.co.kr/goods/77271",
      "topics": [
       "Bouncy / chewy texture",
@@ -5700,7 +5698,7 @@
      "size": "80ml",
      "priceKrw": 28000,
      "rating": 4.64,
-     "reviews": 4022,
+     "reviews": 4025,
      "url": "https://www.hwahae.co.kr/goods/75134",
      "topics": [
       "Fixes inner dryness",
@@ -5720,7 +5718,7 @@
      "size": "100 ml / 3.38 fl. oz.",
      "priceKrw": 24000,
      "rating": 4.68,
-     "reviews": 28023,
+     "reviews": 28027,
      "url": "https://www.hwahae.co.kr/goods/69344",
      "topics": [
       "Fresh / light",
@@ -5740,7 +5738,7 @@
      "size": "60ml",
      "priceKrw": 28000,
      "rating": 4.59,
-     "reviews": 44640,
+     "reviews": 44643,
      "url": "https://www.hwahae.co.kr/goods/45194",
      "topics": [
       "Glowy",
@@ -5760,7 +5758,7 @@
      "size": "200ml",
      "priceKrw": 15000,
      "rating": 4.43,
-     "reviews": 95604,
+     "reviews": 95605,
      "url": "https://www.hwahae.co.kr/goods/48436",
      "topics": [
       "Exfoliates well",
@@ -5770,7 +5768,27 @@
     },
     {
      "rank": 10,
-     "delta": 0,
+     "delta": 2,
+     "isNew": false,
+     "id": 2007562,
+     "name": "페이스 앤 바디 로션 포 베이비",
+     "brand": "클라리케",
+     "brandEn": "Keulrarike",
+     "brandOfficial": false,
+     "size": "347ml",
+     "priceKrw": 45000,
+     "rating": 4.8,
+     "reviews": 1454,
+     "url": "https://www.hwahae.co.kr/products/2007562",
+     "topics": [
+      "Comforting",
+      "Non-sticky",
+      "Absorbs well"
+     ]
+    },
+    {
+     "rank": 11,
+     "delta": -1,
      "isNew": false,
      "id": 2131293,
      "name": "세라마이드 아토 로션",
@@ -5789,8 +5807,8 @@
      ]
     },
     {
-     "rank": 11,
-     "delta": 0,
+     "rank": 12,
+     "delta": -1,
      "isNew": false,
      "id": 2113285,
      "name": "PDRN 히알루론산 캡슐 100 세럼",
@@ -5800,7 +5818,7 @@
      "size": "30 mL / 1.01 fl.oz.",
      "priceKrw": 39000,
      "rating": 4.61,
-     "reviews": 13201,
+     "reviews": 13202,
      "url": "https://www.hwahae.co.kr/goods/69360",
      "topics": [
       "Glowy",
@@ -5809,28 +5827,8 @@
      ]
     },
     {
-     "rank": 12,
-     "delta": 1,
-     "isNew": false,
-     "id": 2007562,
-     "name": "페이스 앤 바디 로션 포 베이비",
-     "brand": "클라리케",
-     "brandEn": "Keulrarike",
-     "brandOfficial": false,
-     "size": "347ml",
-     "priceKrw": 45000,
-     "rating": 4.8,
-     "reviews": 1448,
-     "url": "https://www.hwahae.co.kr/products/2007562",
-     "topics": [
-      "Comforting",
-      "Non-sticky",
-      "Absorbs well"
-     ]
-    },
-    {
      "rank": 13,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 1984093,
      "name": "다이브인 저분자 히알루론산 크림",
@@ -5840,7 +5838,7 @@
      "size": "80 ml / 2.70 fl. oz.",
      "priceKrw": 21000,
      "rating": 4.62,
-     "reviews": 26638,
+     "reviews": 26642,
      "url": "https://www.hwahae.co.kr/goods/46604",
      "topics": [
       "Fresh / light",
@@ -5850,7 +5848,7 @@
     },
     {
      "rank": 14,
-     "delta": 1,
+     "delta": 0,
      "isNew": false,
      "id": 2205251,
      "name": "다이브인 저분자 히알루론산 세럼",
@@ -5860,7 +5858,7 @@
      "size": "50 ml / 1.69 fl. oz.",
      "priceKrw": 22000,
      "rating": 4.73,
-     "reviews": 88023,
+     "reviews": 88036,
      "url": "https://www.hwahae.co.kr/goods/79352",
      "topics": [
       "Hydrating",
@@ -5870,7 +5868,7 @@
     },
     {
      "rank": 15,
-     "delta": -1,
+     "delta": 0,
      "isNew": false,
      "id": 2001721,
      "name": "아쿠아 스쿠알란 세럼",
@@ -5880,7 +5878,7 @@
      "size": "50ml",
      "priceKrw": 21000,
      "rating": 4.71,
-     "reviews": 12312,
+     "reviews": 12314,
      "url": "https://www.hwahae.co.kr/goods/45153",
      "topics": [
       "Bouncy / chewy texture",
@@ -5890,27 +5888,7 @@
     },
     {
      "rank": 16,
-     "delta": 0,
-     "isNew": false,
-     "id": 2130253,
-     "name": "PDRN 히알루론산 100 수분 크림",
-     "brand": "아누아",
-     "brandEn": "Anua",
-     "brandOfficial": false,
-     "size": "60mL / 2.02 fl. oz.",
-     "priceKrw": 32000,
-     "rating": 4.65,
-     "reviews": 5726,
-     "url": "https://www.hwahae.co.kr/goods/70767",
-     "topics": [
-      "Glowy",
-      "Absorbs well",
-      "Fixes inner dryness"
-     ]
-    },
-    {
-     "rank": 17,
-     "delta": 6,
+     "delta": 1,
      "isNew": false,
      "id": 2195805,
      "name": "레드 블레미쉬 클리어 수딩 크림 EX",
@@ -5920,7 +5898,7 @@
      "size": "70ml",
      "priceKrw": 38000,
      "rating": 4.67,
-     "reviews": 44424,
+     "reviews": 44426,
      "url": "https://www.hwahae.co.kr/goods/80688",
      "topics": [
       "Soothing",
@@ -5929,7 +5907,47 @@
      ]
     },
     {
+     "rank": 17,
+     "delta": -1,
+     "isNew": false,
+     "id": 2130253,
+     "name": "PDRN 히알루론산 100 수분 크림",
+     "brand": "아누아",
+     "brandEn": "Anua",
+     "brandOfficial": false,
+     "size": "60mL / 2.02 fl. oz.",
+     "priceKrw": 32000,
+     "rating": 4.65,
+     "reviews": 5728,
+     "url": "https://www.hwahae.co.kr/goods/70767",
+     "topics": [
+      "Glowy",
+      "Absorbs well",
+      "Fixes inner dryness"
+     ]
+    },
+    {
      "rank": 18,
+     "delta": 3,
+     "isNew": false,
+     "id": 2206999,
+     "name": "다이브인 저분자 히알루론산 토너",
+     "brand": "토리든",
+     "brandEn": "Torriden",
+     "brandOfficial": true,
+     "size": "300 ml / 10.14 fl. oz.",
+     "priceKrw": 21000,
+     "rating": 4.81,
+     "reviews": 37340,
+     "url": "https://www.hwahae.co.kr/goods/79631",
+     "topics": [
+      "Absorbs well",
+      "Non-irritating",
+      "Hydrating"
+     ]
+    },
+    {
+     "rank": 19,
      "delta": -1,
      "isNew": false,
      "id": 2017136,
@@ -5940,7 +5958,7 @@
      "size": "300 ml / 10.14 fl. oz.",
      "priceKrw": 21000,
      "rating": 4.7,
-     "reviews": 10013,
+     "reviews": 10015,
      "url": "https://www.hwahae.co.kr/goods/62479",
      "topics": [
       "Fixes inner dryness",
@@ -5949,7 +5967,7 @@
      ]
     },
     {
-     "rank": 19,
+     "rank": 20,
      "delta": -1,
      "isNew": false,
      "id": 2109968,
@@ -5966,29 +5984,9 @@
       "Pore care",
       "Lightweight"
      ]
-    },
-    {
-     "rank": 20,
-     "delta": 0,
-     "isNew": false,
-     "id": 1998036,
-     "name": "레드 블레미쉬 클리어 수딩 크림",
-     "brand": "닥터지",
-     "brandEn": "Dr.G",
-     "brandOfficial": true,
-     "size": "50 ml / 2.36 fl.oz.",
-     "priceKrw": 31000,
-     "rating": 4.39,
-     "reviews": 43292,
-     "url": "https://www.hwahae.co.kr/goods/75590",
-     "topics": [
-      "Fresh / light",
-      "Soothing",
-      "Lightweight"
-     ]
     }
    ]
   }
  ],
- "updatedAt": "2026-12-10 05:00:00"
+ "updatedAt": "2026-12-17 05:00:00"
 }

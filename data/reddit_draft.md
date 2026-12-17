@@ -1,23 +1,24 @@
-Title: What moved on Hwahae (Korea's biggest cosmetics review app) this week, 2026-12-03 to 2026-12-10
+Title: What moved on Hwahae (Korea's biggest cosmetics review app) this week, 2026-12-10 to 2026-12-17
 
 I track the public Hwahae top 20s every day. Here is what changed over the last week. Ratings and review counts are from Korean users.
 
 **Biggest climbers**
 
-- Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #17 to #9 in Korean serums and essences (4.71, 291 reviews)
-- Rijyueksel 비타 B3 크림: #18 to #14 in Korean moisturizers (4.52, 574 reviews)
-- beplain Milk Ceramide Lip Essence: #15 to #12 in Korean lip products (4.61, 214 reviews)
-- Laneige Lip Sleeping Mask EX (Berry): #7 to #5 in Korean lip products (4.48, 3,888 reviews)
-- AMPLE:N Ceramide Shot Ampoule: #9 to #7 in Korean serums and essences (4.53, 10,113 reviews)
-- ShionLe Kelp Collagen Firming Mask: #14 to #12 in Korean face masks (4.59, 1,842 reviews)
-- Parnell Cicamanu Serum Cushion SPF45 PA++ (Shade 21): #18 to #16 in Korean cushion foundations (4.06, 827 reviews)
+- Dr.G Red Blemish Clear Soothing Cream EX: #7 to #5 in Korean moisturizers (4.67, 44,426 reviews)
+- Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #9 to #7 in Korean serums and essences (4.71, 291 reviews)
+- Parnell Cicamanu Serum Cushion SPF45 PA++ (Shade 21): #16 to #14 in Korean cushion foundations (4.06, 827 reviews)
+- beplain Mung Bean Pore Clearing LHA Toner: #19 to #17 in Korean toners (4.60, 721 reviews)
+- beplain Cicaterol Toner: #20 to #18 in Korean toners (4.71, 2,716 reviews)
+- freemay Olive Cica Calming Ampoule Mask: #10 to #9 in Korean face masks (4.73, 5,821 reviews)
+- Round Lab Birch Juice Mineral Sunscreen SPF50+ PA++++: #10 to #9 in Korean sunscreens (4.53, 3,765 reviews)
 
 **New in a top 20**
 
-- Nyuberipeu Matcha Deeperping Cleansing Milk: #15 in Korean cleansers
-- Dewytree AC Deep Calming Pore Pad: #20 in Korean face masks
-- LUNA 하이퍼 핏 필터 쿠션 [SPF50+/PA++++]: #20 in Korean cushion foundations
-- hince Raw Glow Gel Tint (02 Raw Rose): #20 in Korean lip products
+- Eposel 코어3 세럼: #8 in Korean serums and essences
+- beplain 녹두 모공 클리어링 필터 패드: #19 in Korean face masks
+- TOCOBO Vita Glazed Lip Mask: #19 in Korean lip products
+- Aestura 아토베리어365 캡슐 토너: #20 in Korean toners
+- isoi Lip Treatment Rose Lip Balm (Rosy Coral): #20 in Korean lip products
 
 **In the overall top 20 every day (2 days)**
 
@@ -26,8 +27,8 @@ I track the public Hwahae top 20s every day. Here is what changed over the last 
 - Abib Hyaluronic Boom Serum Water Drop (#3 today)
 - beplain Mung Bean pH-Balanced Cleansing Foam (#4 today)
 - S.NATURE Aqua Oasis Toner (#5 today)
-- Wellage Real Hyaluronic Blue 100 Ampoule (#6 today)
-- KLALYKKE Face & Body Lotion for Baby (#7 today)
+- KLALYKKE Face & Body Lotion for Baby (#6 today)
+- Wellage Real Hyaluronic Blue 100 Ampoule (#7 today)
 
 Full daily lists (English names, Korean prices) if anyone wants them: https://koreanbeautynow.com/this-week/
 
