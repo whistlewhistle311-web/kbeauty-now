@@ -1,14 +1,6 @@
 {
- "at": "2026-12-17T15:21Z",
+ "at": "2026-12-17T19:57Z",
  "actors": [
-  {
-   "name": "naver-shopping-insight-search-trends",
-   "title": "Naver DataLab Scraper - Shopping Insight & Keyword Trends API",
-   "users30": 1,
-   "users": 2,
-   "runs": 30,
-   "pricing": "FREE"
-  },
   {
    "name": "hwahae-kbeauty-ranking-tracker",
    "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
@@ -24,6 +16,14 @@
    "users": 2,
    "runs": 95,
    "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "naver-shopping-insight-search-trends",
+   "title": "Naver DataLab Scraper - Shopping Insight & Keyword Trends API",
+   "users30": 1,
+   "users": 2,
+   "runs": 30,
+   "pricing": "FREE"
   },
   {
    "name": "naver-news-blog-search-api",
