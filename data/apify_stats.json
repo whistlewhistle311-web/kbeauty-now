@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:45Z",
+ "at": "2026-12-17T15:21Z",
  "actors": [
   {
    "name": "naver-shopping-insight-search-trends",
@@ -7,14 +7,6 @@
    "users30": 1,
    "users": 2,
    "runs": 30,
-   "pricing": "FREE"
-  },
-  {
-   "name": "naver-news-blog-search-api",
-   "title": "Naver News & Blog Scraper - Cafe Keyword Monitor (Official API)",
-   "users30": 1,
-   "users": 2,
-   "runs": 29,
    "pricing": "FREE"
   },
   {
@@ -32,6 +24,14 @@
    "users": 2,
    "runs": 95,
    "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "naver-news-blog-search-api",
+   "title": "Naver News & Blog Scraper - Cafe Keyword Monitor (Official API)",
+   "users30": 1,
+   "users": 2,
+   "runs": 29,
+   "pricing": "FREE"
   },
   {
    "name": "daangn-used-price-index",
