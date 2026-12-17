@@ -4,13 +4,13 @@ I track the public Hwahae top 20s every day. Here is what changed over the last 
 
 **Biggest climbers**
 
-- Dr.G Red Blemish Clear Soothing Cream EX: #7 to #5 in Korean moisturizers (4.67, 44,426 reviews)
+- Dr.G Red Blemish Clear Soothing Cream EX: #7 to #5 in Korean moisturizers (4.67, 44,428 reviews)
 - Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #9 to #7 in Korean serums and essences (4.71, 291 reviews)
 - Parnell Cicamanu Serum Cushion SPF45 PA++ (Shade 21): #16 to #14 in Korean cushion foundations (4.06, 827 reviews)
 - beplain Mung Bean Pore Clearing LHA Toner: #19 to #17 in Korean toners (4.60, 721 reviews)
 - beplain Cicaterol Toner: #20 to #18 in Korean toners (4.71, 2,716 reviews)
 - freemay Olive Cica Calming Ampoule Mask: #10 to #9 in Korean face masks (4.73, 5,821 reviews)
-- Round Lab Birch Juice Mineral Sunscreen SPF50+ PA++++: #10 to #9 in Korean sunscreens (4.53, 3,765 reviews)
+- Round Lab Birch Juice Mineral Sunscreen SPF50+ PA++++: #10 to #9 in Korean sunscreens (4.53, 3,764 reviews)
 
 **New in a top 20**
 
