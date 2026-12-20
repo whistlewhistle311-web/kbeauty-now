@@ -1,6 +1,14 @@
 {
- "at": "2026-12-19T21:40Z",
+ "at": "2026-12-20T00:01Z",
  "actors": [
+  {
+   "name": "danawa-price-compare",
+   "title": "Korea Price Comparison (Danawa) - Naver Shopping Alternative",
+   "users30": 1,
+   "users": 2,
+   "runs": 95,
+   "pricing": "PAY_PER_EVENT"
+  },
   {
    "name": "naver-shopping-insight-search-trends",
    "title": "Naver DataLab Scraper - Shopping Insight & Keyword Trends API",
@@ -16,14 +24,6 @@
    "users": 2,
    "runs": 29,
    "pricing": "FREE"
-  },
-  {
-   "name": "danawa-price-compare",
-   "title": "Korea Price Comparison (Danawa) - Naver Shopping Alternative",
-   "users30": 1,
-   "users": 2,
-   "runs": 95,
-   "pricing": "PAY_PER_EVENT"
   },
   {
    "name": "hwahae-kbeauty-ranking-tracker",
