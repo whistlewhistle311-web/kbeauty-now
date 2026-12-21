@@ -4,7 +4,7 @@ I track the public Hwahae top 20s every day. Here is what changed over the last 
 
 **Biggest climbers**
 
-- Dr.G Red Blemish Clear Soothing Cream EX: #7 to #5 in Korean moisturizers (4.68, 44,457 reviews)
+- Dr.G Red Blemish Clear Soothing Cream EX: #7 to #5 in Korean moisturizers (4.68, 44,463 reviews)
 - Dakteoikua NMN 1% 나이아신아마이드 2% 에너자이징 글로우 세럼: #9 to #7 in Korean serums and essences (4.71, 291 reviews)
 - Parnell Cicamanu Serum Cushion SPF45 PA++ (Shade 21): #16 to #14 in Korean cushion foundations (4.06, 829 reviews)
 - beplain Mung Bean Pore Clearing LHA Toner: #19 to #17 in Korean toners (4.60, 723 reviews)
