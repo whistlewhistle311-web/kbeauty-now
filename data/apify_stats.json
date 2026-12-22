@@ -1,21 +1,13 @@
 {
- "at": "2026-12-22T12:04Z",
+ "at": "2026-12-22T14:22Z",
  "actors": [
   {
-   "name": "naver-shopping-insight-search-trends",
-   "title": "Naver DataLab Scraper - Shopping Insight & Keyword Trends API",
+   "name": "hwahae-kbeauty-ranking-tracker",
+   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
    "users30": 1,
    "users": 2,
-   "runs": 30,
-   "pricing": "FREE"
-  },
-  {
-   "name": "naver-news-blog-search-api",
-   "title": "Naver News & Blog Scraper - Cafe Keyword Monitor (Official API)",
-   "users30": 1,
-   "users": 2,
-   "runs": 29,
-   "pricing": "FREE"
+   "runs": 28,
+   "pricing": "PAY_PER_EVENT"
   },
   {
    "name": "danawa-price-compare",
@@ -26,12 +18,20 @@
    "pricing": "PAY_PER_EVENT"
   },
   {
-   "name": "hwahae-kbeauty-ranking-tracker",
-   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
+   "name": "naver-news-blog-search-api",
+   "title": "Naver News & Blog Scraper - Cafe Keyword Monitor (Official API)",
    "users30": 1,
    "users": 2,
-   "runs": 28,
-   "pricing": "PAY_PER_EVENT"
+   "runs": 29,
+   "pricing": "FREE"
+  },
+  {
+   "name": "naver-shopping-insight-search-trends",
+   "title": "Naver DataLab Scraper - Shopping Insight & Keyword Trends API",
+   "users30": 1,
+   "users": 2,
+   "runs": 30,
+   "pricing": "FREE"
   },
   {
    "name": "daangn-used-price-index",
