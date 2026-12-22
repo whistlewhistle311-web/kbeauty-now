@@ -3,17 +3,19 @@ on:
   workflow_dispatch:
     inputs:
       slot: {description: 'post index 0-2', required: false, default: ''}
-  schedule:
-    # 20:43 KST, with two backups. GitHub can start a scheduled run hours late or drop it;
-    # threads_post.py posts the evening slot whenever it runs and never posts the same day twice.
-    - cron: '43 11 * * *'
-    - cron: '43 13 * * *'
-    - cron: '43 15 * * *'
+  # Closed 2026-12-22, see CLOSED.md
+  # schedule:
+  #   # 20:43 KST, with two backups. GitHub can start a scheduled run hours late or drop it;
+  #   # threads_post.py posts the evening slot whenever it runs and never posts the same day twice.
+  #   - cron: '43 11 * * *'
+  #   - cron: '43 13 * * *'
+  #   - cron: '43 15 * * *'
 permissions:
   contents: write
 jobs:
   post:
     runs-on: ubuntu-latest
+    if: false  # closed 2026-12-22, see CLOSED.md
     steps:
       - uses: actions/checkout@v4
       - run: git pull -q || true

@@ -1,14 +1,16 @@
 name: daily-rankings
 on:
-  schedule:
-    - cron: '17 21 * * *'   # 06:17 KST, after Hwahae's 05:00 ranking update
-    - cron: '17 3 * * *'    # 12:17 KST, catches days when Hwahae publishes late (same-day reruns are idempotent)
+  # Closed 2026-12-22, see CLOSED.md
+  # schedule:
+  #   - cron: '17 21 * * *'   # 06:17 KST, after Hwahae's 05:00 ranking update
+  #   - cron: '17 3 * * *'    # 12:17 KST, catches days when Hwahae publishes late (same-day reruns are idempotent)
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   update:
     runs-on: ubuntu-latest
+    if: false  # closed 2026-12-22, see CLOSED.md
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
