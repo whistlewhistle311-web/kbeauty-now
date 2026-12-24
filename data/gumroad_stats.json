@@ -1,12 +1,20 @@
 {
- "at": "2026-12-24T07:51+00:00",
+ "at": "2026-12-24T15:54+00:00",
  "products": [
+  {
+   "name": "Small Parts, a Framer template for kids' drama clubs",
+   "price_cents": 3900,
+   "sales_count": 0,
+   "sales_usd_cents": 0.0,
+   "published": false,
+   "url": "https://whistledown8.gumroad.com/l/small-parts"
+  },
   {
    "name": "Agenda 2027 + Presupuesto para imprimir (34 páginas, Carta y A4)",
    "price_cents": 800,
    "sales_count": 0,
    "sales_usd_cents": 0.0,
-   "published": true,
+   "published": false,
    "url": "https://whistledown8.gumroad.com/l/agenda-2027-presupuesto"
   },
   {
@@ -14,7 +22,7 @@
    "price_cents": 800,
    "sales_count": 0,
    "sales_usd_cents": 0.0,
-   "published": true,
+   "published": false,
    "url": "https://whistledown8.gumroad.com/l/2027-planner-budget"
   },
   {
@@ -22,7 +30,7 @@
    "price_cents": 900,
    "sales_count": 0,
    "sales_usd_cents": 0.0,
-   "published": true,
+   "published": false,
    "url": "https://whistledown8.gumroad.com/l/korean-kdrama-workbook"
   },
   {
@@ -30,7 +38,7 @@
    "price_cents": 780,
    "sales_count": 0,
    "sales_usd_cents": 0.0,
-   "published": true,
+   "published": false,
    "url": "https://whistledown8.gumroad.com/l/kakeibo-2027"
   },
   {
@@ -38,7 +46,7 @@
    "price_cents": 1200,
    "sales_count": 0,
    "sales_usd_cents": 0.0,
-   "published": true,
+   "published": false,
    "url": "https://whistledown8.gumroad.com/l/private-practice-tracker-2027"
   },
   {
@@ -46,7 +54,7 @@
    "price_cents": 500,
    "sales_count": 0,
    "sales_usd_cents": 0.0,
-   "published": true,
+   "published": false,
    "url": "https://whistledown8.gumroad.com/l/plano-sair-das-dividas"
   },
   {
@@ -54,7 +62,7 @@
    "price_cents": 500,
    "sales_count": 0,
    "sales_usd_cents": 0.0,
-   "published": true,
+   "published": false,
    "url": "https://whistledown8.gumroad.com/l/planilha-de-gastos-2027"
   },
   {
@@ -62,7 +70,7 @@
    "price_cents": 500,
    "sales_count": 0,
    "sales_usd_cents": 0.0,
-   "published": true,
+   "published": false,
    "url": "https://whistledown8.gumroad.com/l/plan-deudas"
   },
   {
@@ -70,16 +78,8 @@
    "price_cents": 500,
    "sales_count": 0,
    "sales_usd_cents": 0.0,
-   "published": true,
+   "published": false,
    "url": "https://whistledown8.gumroad.com/l/presupuesto-2027"
-  },
-  {
-   "name": "Holiday Budget & Christmas Gift Tracker (Google Sheets + Excel)",
-   "price_cents": 500,
-   "sales_count": 0,
-   "sales_usd_cents": 0.0,
-   "published": true,
-   "url": "https://whistledown8.gumroad.com/l/holiday-budget-tracker"
   }
  ],
  "sales": []
