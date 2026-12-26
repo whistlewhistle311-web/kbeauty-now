@@ -1,29 +1,13 @@
 {
- "at": "2026-12-25T22:10Z",
+ "at": "2026-12-26T02:37Z",
  "actors": [
   {
    "name": "danawa-price-compare",
    "title": "Korea Price Comparison (Danawa) - Naver Shopping Alternative",
-   "users30": 1,
-   "users": 3,
-   "runs": 99,
+   "users30": 2,
+   "users": 4,
+   "runs": 100,
    "pricing": "PAY_PER_EVENT"
-  },
-  {
-   "name": "hwahae-kbeauty-ranking-tracker",
-   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
-   "users30": 1,
-   "users": 2,
-   "runs": 28,
-   "pricing": "PAY_PER_EVENT"
-  },
-  {
-   "name": "naver-news-blog-search-api",
-   "title": "Naver News & Blog Scraper - Cafe Keyword Monitor (Official API)",
-   "users30": 1,
-   "users": 2,
-   "runs": 29,
-   "pricing": "FREE"
   },
   {
    "name": "naver-shopping-insight-search-trends",
@@ -34,11 +18,19 @@
    "pricing": "FREE"
   },
   {
-   "name": "kakao-map-places-api",
-   "title": "Kakao Map Scraper - Places Extractor (Official API, No 45 Cap)",
-   "users30": 0,
-   "users": 1,
-   "runs": 2,
+   "name": "naver-news-blog-search-api",
+   "title": "Naver News & Blog Scraper - Cafe Keyword Monitor (Official API)",
+   "users30": 1,
+   "users": 2,
+   "runs": 29,
+   "pricing": "FREE"
+  },
+  {
+   "name": "hwahae-kbeauty-ranking-tracker",
+   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
+   "users30": 1,
+   "users": 2,
+   "runs": 28,
    "pricing": "PAY_PER_EVENT"
   },
   {
@@ -47,6 +39,14 @@
    "users30": 1,
    "users": 1,
    "runs": 30,
+   "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "kakao-map-places-api",
+   "title": "Kakao Map Scraper - Places Extractor (Official API, No 45 Cap)",
+   "users30": 0,
+   "users": 1,
+   "runs": 2,
    "pricing": "PAY_PER_EVENT"
   }
  ],
