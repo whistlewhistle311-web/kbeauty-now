@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T20:26Z",
+ "at": "2026-12-27T00:00Z",
  "actors": [
   {
    "name": "danawa-price-compare",
@@ -10,20 +10,20 @@
    "pricing": "PAY_PER_EVENT"
   },
   {
-   "name": "naver-news-blog-search-api",
-   "title": "Naver News & Blog Scraper - Cafe Keyword Monitor (Official API)",
-   "users30": 1,
-   "users": 2,
-   "runs": 29,
-   "pricing": "FREE"
-  },
-  {
    "name": "hwahae-kbeauty-ranking-tracker",
    "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
    "users30": 1,
    "users": 2,
    "runs": 28,
    "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "naver-news-blog-search-api",
+   "title": "Naver News & Blog Scraper - Cafe Keyword Monitor (Official API)",
+   "users30": 1,
+   "users": 2,
+   "runs": 29,
+   "pricing": "FREE"
   },
   {
    "name": "naver-shopping-insight-search-trends",
