@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T12:24Z",
+ "at": "2026-12-28T22:58Z",
  "actors": [
   {
    "name": "danawa-price-compare",
@@ -7,14 +7,6 @@
    "users30": 2,
    "users": 4,
    "runs": 105,
-   "pricing": "PAY_PER_EVENT"
-  },
-  {
-   "name": "hwahae-kbeauty-ranking-tracker",
-   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
-   "users30": 1,
-   "users": 2,
-   "runs": 28,
    "pricing": "PAY_PER_EVENT"
   },
   {
@@ -34,11 +26,11 @@
    "pricing": "FREE"
   },
   {
-   "name": "daangn-used-price-index",
-   "title": "Daangn Scraper - Karrot Used Price Index (Korea Second-hand)",
+   "name": "hwahae-kbeauty-ranking-tracker",
+   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
    "users30": 1,
-   "users": 1,
-   "runs": 30,
+   "users": 2,
+   "runs": 28,
    "pricing": "PAY_PER_EVENT"
   },
   {
@@ -47,6 +39,14 @@
    "users30": 0,
    "users": 1,
    "runs": 2,
+   "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "daangn-used-price-index",
+   "title": "Daangn Scraper - Karrot Used Price Index (Korea Second-hand)",
+   "users30": 1,
+   "users": 1,
+   "runs": 30,
    "pricing": "PAY_PER_EVENT"
   }
  ],
