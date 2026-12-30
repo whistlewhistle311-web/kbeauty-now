@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T09:52Z",
+ "at": "2026-12-30T22:41Z",
  "actors": [
   {
    "name": "danawa-price-compare",
@@ -8,6 +8,14 @@
    "users": 4,
    "runs": 105,
    "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "naver-news-blog-search-api",
+   "title": "Naver News & Blog Scraper - Cafe Keyword Monitor (Official API)",
+   "users30": 1,
+   "users": 2,
+   "runs": 29,
+   "pricing": "FREE"
   },
   {
    "name": "hwahae-kbeauty-ranking-tracker",
@@ -26,12 +34,12 @@
    "pricing": "FREE"
   },
   {
-   "name": "naver-news-blog-search-api",
-   "title": "Naver News & Blog Scraper - Cafe Keyword Monitor (Official API)",
-   "users30": 1,
-   "users": 2,
-   "runs": 29,
-   "pricing": "FREE"
+   "name": "kakao-map-places-api",
+   "title": "Kakao Map Scraper - Places Extractor (Official API, No 45 Cap)",
+   "users30": 0,
+   "users": 1,
+   "runs": 2,
+   "pricing": "PAY_PER_EVENT"
   },
   {
    "name": "daangn-used-price-index",
@@ -39,14 +47,6 @@
    "users30": 1,
    "users": 1,
    "runs": 30,
-   "pricing": "PAY_PER_EVENT"
-  },
-  {
-   "name": "kakao-map-places-api",
-   "title": "Kakao Map Scraper - Places Extractor (Official API, No 45 Cap)",
-   "users30": 0,
-   "users": 1,
-   "runs": 2,
    "pricing": "PAY_PER_EVENT"
   }
  ],
