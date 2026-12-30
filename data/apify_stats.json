@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T02:12Z",
+ "at": "2026-12-30T09:52Z",
  "actors": [
   {
    "name": "danawa-price-compare",
@@ -7,6 +7,14 @@
    "users30": 2,
    "users": 4,
    "runs": 105,
+   "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "hwahae-kbeauty-ranking-tracker",
+   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
+   "users30": 1,
+   "users": 2,
+   "runs": 28,
    "pricing": "PAY_PER_EVENT"
   },
   {
@@ -24,14 +32,6 @@
    "users": 2,
    "runs": 29,
    "pricing": "FREE"
-  },
-  {
-   "name": "hwahae-kbeauty-ranking-tracker",
-   "title": "Hwahae Scraper - K-Beauty Rankings API (Korean Skincare)",
-   "users30": 1,
-   "users": 2,
-   "runs": 28,
-   "pricing": "PAY_PER_EVENT"
   },
   {
    "name": "daangn-used-price-index",
