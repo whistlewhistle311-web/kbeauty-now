@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T11:49Z",
+ "at": "2027-01-01T20:28Z",
  "actors": [
   {
    "name": "danawa-price-compare",
@@ -8,6 +8,14 @@
    "users": 4,
    "runs": 105,
    "pricing": "PAY_PER_EVENT"
+  },
+  {
+   "name": "naver-shopping-insight-search-trends",
+   "title": "Naver DataLab Scraper - Shopping Insight & Keyword Trends API",
+   "users30": 1,
+   "users": 2,
+   "runs": 30,
+   "pricing": "FREE"
   },
   {
    "name": "naver-news-blog-search-api",
@@ -24,14 +32,6 @@
    "users": 2,
    "runs": 28,
    "pricing": "PAY_PER_EVENT"
-  },
-  {
-   "name": "naver-shopping-insight-search-trends",
-   "title": "Naver DataLab Scraper - Shopping Insight & Keyword Trends API",
-   "users30": 1,
-   "users": 2,
-   "runs": 30,
-   "pricing": "FREE"
   },
   {
    "name": "daangn-used-price-index",
